@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="760" viewBox="0 0 1100 760" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #fff; }
+      .entity, .attr { fill: #fff; stroke: #000; stroke-width: 3; }
+      .pk-attr { fill: #fff; stroke: #000; stroke-width: 4; }
+      .line { stroke: #000; stroke-width: 2.4; fill: none; }
+      .entity-text { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 30px; font-weight: 700; fill: #000; text-anchor: middle; }
+      .attr-text { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 26px; font-weight: 700; fill: #000; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1100" height="760" />
+  <line class="line" x1="455.79" y1="300.00" x2="228.38" y2="195.88" />
+  <ellipse class="pk-attr" cx="150" cy="160" rx="118" ry="48" />
+  <text class="attr-text" x="150" y="169">用户ID</text>
+  <line class="line" x1="102" y1="184" x2="198" y2="184" />
+  <line class="line" x1="525.19" y1="300.00" x2="381.55" y2="119.62" />
+  <ellipse class="attr" cx="350" cy="80" rx="95" ry="42" />
+  <text class="attr-text" x="350" y="89">用户名</text>
+  <line class="line" x1="573.33" y1="300.00" x2="603.02" y2="121.89" />
+  <ellipse class="attr" cx="610" cy="80" rx="95" ry="42" />
+  <text class="attr-text" x="610" y="89">密码</text>
+  <line class="line" x1="636.25" y1="300.00" x2="799.36" y2="185.54" />
+  <ellipse class="attr" cx="850" cy="150" rx="95" ry="42" />
+  <text class="attr-text" x="850" y="159">昵称</text>
+  <line class="line" x1="695.00" y1="342.46" x2="815.81" y2="335.46" />
+  <ellipse class="attr" cx="910" cy="330" rx="95" ry="42" />
+  <text class="attr-text" x="910" y="339">手机号</text>
+  <line class="line" x1="636.67" y1="400.00" x2="729.15" y2="464.52" />
+  <ellipse class="attr" cx="780" cy="500" rx="95" ry="42" />
+  <text class="attr-text" x="780" y="509">邮箱</text>
+  <line class="line" x1="559.05" y1="400.00" x2="544.99" y2="518.06" />
+  <ellipse class="attr" cx="540" cy="560" rx="95" ry="42" />
+  <text class="attr-text" x="540" y="569">学号</text>
+  <line class="line" x1="484.12" y1="400.00" x2="345.26" y2="485.84" />
+  <ellipse class="attr" cx="290" cy="520" rx="95" ry="42" />
+  <text class="attr-text" x="290" y="529">学校</text>
+  <line class="line" x1="435.00" y1="360.00" x2="203.59" y2="377.80" />
+  <ellipse class="attr" cx="110" cy="385" rx="95" ry="42" />
+  <text class="attr-text" x="110" y="394">认证状态</text>
+  <line class="line" x1="435.00" y1="327.14" x2="198.28" y2="285.52" />
+  <ellipse class="attr" cx="110" cy="270" rx="95" ry="42" />
+  <text class="attr-text" x="110" y="279">信用分</text>
+  <line class="line" x1="520.00" y1="400.00" x2="285.12" y2="660.98" />
+  <ellipse class="attr" cx="250" cy="700" rx="95" ry="42" />
+  <text class="attr-text" x="250" y="709">角色</text>
+  <line class="line" x1="584.29" y1="400.00" x2="684.03" y2="658.60" />
+  <ellipse class="attr" cx="700" cy="700" rx="95" ry="42" />
+  <text class="attr-text" x="700" y="709">状态</text>
+  <rect class="entity" x="435" y="300" width="260" height="100" />
+  <text class="entity-text" x="565" y="359">用户</text>
+</svg>

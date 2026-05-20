@@ -1,0 +1,40 @@
+[2026-04-19 11:52:30] scene=order_report_review success=true message=AI 建议生成成功 meta={"scene":"order_report_review","keyword":"CT2045694505116282880","extra":18}
+[2026-04-19 11:53:12] scene=order_report_review success=true message=AI 建议生成成功 meta={"scene":"order_report_review","keyword":"CT2045694505116282880","extra":18}
+[2026-04-19 19:19:47] scene=product_recommendation success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_recommendation","keyword":"手机","extra":1}
+[2026-04-19 19:21:38] scene=product_recommendation success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_recommendation","keyword":"手机","extra":1}
+[2026-04-19 19:23:03] scene=product_recommendation success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_recommendation","keyword":"手机","extra":1}
+[2026-04-19 19:25:23] scene=product_recommendation success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_recommendation","keyword":"手机","extra":1}
+[2026-04-19 19:25:31] scene=product_recommendation success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_recommendation","keyword":"手机","extra":1}
+[2026-04-19 19:30:38] scene=product_recommendation success=false message=I/O error on POST request for "https://tokenx24.com/v1/responses": timeout meta={"scene":"product_recommendation","keyword":"手机","extra":1}
+[2026-04-19 19:30:41] scene=product_recommendation success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_recommendation","keyword":"手机","extra":1}
+[2026-04-19 19:31:36] scene=product_recommendation success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_recommendation","keyword":"手机","extra":1}
+[2026-04-19 19:31:39] scene=product_recommendation success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_recommendation","keyword":"手机","extra":1}
+[2026-04-19 19:31:40] scene=product_recommendation success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_recommendation","keyword":"手机","extra":1}
+[2026-04-19 19:31:41] scene=product_recommendation success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_recommendation","keyword":"手机","extra":1}
+[2026-04-19 19:31:43] scene=product_recommendation success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_recommendation","keyword":"手机","extra":1}
+[2026-04-19 19:31:44] scene=product_recommendation success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_recommendation","keyword":"手机","extra":1}
+[2026-04-19 19:32:54] scene=product_recommendation success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_recommendation","keyword":"手机","extra":1}
+[2026-04-19 19:33:02] scene=product_recommendation success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_recommendation","keyword":"手机","extra":1}
+[2026-04-19 19:33:31] scene=product_pricing success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_pricing","keyword":"手机","extra":0}
+[2026-04-19 19:33:31] scene=product_pricing success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}"
+[2026-04-19 19:33:36] scene=product_pricing success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_pricing","keyword":"手机","extra":0}
+[2026-04-19 19:33:36] scene=product_pricing success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}"
+[2026-04-19 19:34:33] scene=product_pricing success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_pricing","keyword":"手机","extra":0}
+[2026-04-19 19:34:33] scene=product_pricing success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}"
+[2026-04-19 19:34:43] scene=product_pricing success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_pricing","keyword":"手机","extra":0}
+[2026-04-19 19:34:43] scene=product_pricing success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}"
+[2026-04-19 19:34:53] scene=product_pricing success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}" meta={"scene":"product_pricing","keyword":"手机","extra":0}
+[2026-04-19 19:34:53] scene=product_pricing success=false message=401 : "{"code":"INVALID_API_KEY","message":"Invalid API key"}"
+[2026-04-19 19:41:38] scene=product_pricing success=true message=AI 建议生成成功 meta={"scene":"product_pricing","keyword":"手机","extra":0}
+[2026-04-19 19:41:59] scene=product_recommendation success=true message=AI 建议生成成功 meta={"scene":"product_recommendation","keyword":"手机","extra":1}
+[2026-04-19 20:01:22] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"测试商品-100","extra":108}
+[2026-04-19 20:01:26] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"测试商品-099","extra":107}
+[2026-04-19 20:01:32] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"测试商品-098","extra":106}
+[2026-04-19 20:01:36] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"测试商品-097","extra":105}
+[2026-04-19 20:01:43] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"测试商品-096","extra":104}
+[2026-04-19 20:01:50] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"测试商品-095","extra":103}
+[2026-04-19 20:01:56] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"测试商品-094","extra":102}
+[2026-04-19 20:02:01] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"测试商品-093","extra":101}
+[2026-04-19 20:02:05] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"测试商品-092","extra":100}
+[2026-04-19 20:02:10] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"测试商品-091","extra":99}
+[2026-04-19 20:04:03] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"测试商品-100","extra":108}

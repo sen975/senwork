@@ -1,0 +1,30 @@
+[2026-05-15 18:37:02] scene=product_audit success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout meta={"scene":"product_audit","keyword":"头戴式耳机","extra":143}
+[2026-05-15 18:38:28] scene=product_audit success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout meta={"scene":"product_audit","keyword":"头戴式耳机","extra":143}
+[2026-05-15 18:39:37] scene=product_audit success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout meta={"scene":"product_audit","keyword":"1","extra":144}
+[2026-05-15 18:42:34] scene=product_audit success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout meta={"scene":"product_audit","keyword":"耳机","extra":141}
+[2026-05-15 22:21:47] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"耳机","extra":141}
+[2026-05-15 22:21:54] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"耳机","extra":141}
+[2026-05-15 22:25:00] scene=product_audit success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout meta={"scene":"product_audit","keyword":"测试投诉","extra":145}
+[2026-05-15 22:25:28] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"测试投诉","extra":145}
+[2026-05-15 22:35:50] scene=order_report_review success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout meta={"scene":"order_report_review","keyword":"CT2055293608376713216","extra":20}
+[2026-05-15 22:36:11] scene=order_report_review success=true message=AI 建议生成成功 meta={"scene":"order_report_review","keyword":"CT2055293608376713216","extra":21}
+[2026-05-15 22:36:30] scene=order_report_review success=true message=AI 建议生成成功 meta={"scene":"order_report_review","keyword":"CT2055293608376713216","extra":20}
+[2026-05-15 22:36:55] scene=order_report_review success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout meta={"scene":"order_report_review","keyword":"CT2055293608376713216","extra":22}
+[2026-05-15 22:49:16] scene=order_report_review success=true message=AI 建议生成成功 meta={"scene":"order_report_review","keyword":"CT2055293608376713216","extra":23}
+[2026-05-15 22:50:52] scene=order_report_review success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout meta={"scene":"order_report_review","keyword":"CT2055292840324153344","extra":24}
+[2026-05-15 22:58:58] scene=order_report_review success=true message=AI 建议生成成功 meta={"scene":"order_report_review","keyword":"CT2055292840324153344","extra":25}
+[2026-05-15 23:02:01] scene=order_report_review success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout meta={"scene":"order_report_review","keyword":"CT2055302615288037376","extra":26}
+[2026-05-15 23:02:27] scene=order_report_review success=true message=AI 建议生成成功 meta={"scene":"order_report_review","keyword":"CT2055302615288037376","extra":26}
+[2026-05-15 23:05:53] scene=product_recommendation success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout meta={"scene":"product_recommendation","keyword":"oppo A5\n","extra":0}
+[2026-05-15 23:06:03] scene=product_recommendation success=true message=AI 建议生成成功 meta={"scene":"product_recommendation","keyword":"oppo A5\n","extra":0}
+[2026-05-15 23:06:20] scene=product_pricing success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout meta={"scene":"product_pricing","keyword":"1","extra":0}
+[2026-05-15 23:06:20] scene=product_pricing success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout
+[2026-05-15 23:07:40] scene=product_pricing success=true message=AI 建议生成成功 meta={"scene":"product_pricing","keyword":"1","extra":0}
+[2026-05-15 23:13:00] scene=product_recommendation success=true message=AI 建议生成成功 meta={"scene":"product_recommendation","keyword":"oppoa5","extra":0}
+[2026-05-15 23:13:26] scene=product_pricing success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout meta={"scene":"product_pricing","keyword":"1","extra":0}
+[2026-05-15 23:13:26] scene=product_pricing success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout
+[2026-05-15 23:13:33] scene=product_pricing success=true message=AI 建议生成成功 meta={"scene":"product_pricing","keyword":"1","extra":0}
+[2026-05-15 23:20:04] scene=order_report_review success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout meta={"scene":"order_report_review","keyword":"CT2055307004933373952","extra":27}
+[2026-05-15 23:20:28] scene=order_report_review success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout meta={"scene":"order_report_review","keyword":"CT2055307004933373952","extra":27}
+[2026-05-15 23:20:37] scene=order_report_review success=true message=AI 建议生成成功 meta={"scene":"order_report_review","keyword":"CT2055307004933373952","extra":27}
+[2026-05-15 23:27:48] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"鼠标","extra":146}

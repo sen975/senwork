@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .head { fill: #ffffff; stroke: #000000; stroke-width: 2.6; }
+      .life { stroke: #555555; stroke-width: 2; stroke-dasharray: 8 8; }
+      .act { fill: #ffffff; stroke: #000000; stroke-width: 2.2; }
+      .msg { stroke: #000000; stroke-width: 2.4; fill: none; }
+      .note { fill: #ffffff; stroke: #000000; stroke-width: 1.6; }
+      .alt { fill: none; stroke: #000000; stroke-width: 2; }
+      .title {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 42px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .head-text {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 28px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .step-text {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 28px;
+        font-weight: 700;
+        fill: #000000;
+      }
+      .alt-text {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 28px;
+        font-weight: 700;
+        fill: #000000;
+      }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000000" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1080" />
+  <text class="title" x="800" y="52">统一安全认证时序图</text>
+
+  <rect class="head" x="60" y="78" width="200" height="58" />
+  <text class="head-text" x="160" y="117">用户</text>
+
+  <rect class="head" x="380" y="78" width="340" height="64" />
+  <text class="head-text" x="550" y="108">认证配置</text>
+  <text class="head-text" x="550" y="136">/ SecurityFilterChain</text>
+
+  <rect class="head" x="790" y="78" width="390" height="64" />
+  <text class="head-text" x="985" y="108">JWT认证过滤器</text>
+  <text class="head-text" x="985" y="136">/ Jwt工具</text>
+
+  <rect class="head" x="1215" y="78" width="340" height="64" />
+  <text class="head-text" x="1385" y="108">业务控制器</text>
+  <text class="head-text" x="1385" y="136">/ 当前用户解析器</text>
+
+  <line class="life" x1="160" y1="132" x2="160" y2="1030" />
+  <line class="life" x1="550" y1="132" x2="550" y2="1030" />
+  <line class="life" x1="985" y1="132" x2="985" y2="1030" />
+  <line class="life" x1="1385" y1="132" x2="1385" y2="1030" />
+
+  <rect class="act" x="540" y="170" width="20" height="720" />
+  <rect class="act" x="975" y="235" width="20" height="455" />
+  <rect class="act" x="1375" y="610" width="20" height="170" />
+
+  <line class="msg" x1="160" y1="210" x2="540" y2="210" marker-end="url(#arrow)" />
+  <rect class="note" x="220" y="180" width="360" height="84" />
+  <text class="step-text" x="238" y="220" text-anchor="start"><tspan x="238" dy="0">1. 用户发起受保护请求，</tspan><tspan x="238" dy="32">携带 JWT</tspan></text>
+
+  <line class="msg" x1="560" y1="260" x2="975" y2="260" marker-end="url(#arrow)" />
+  <rect class="note" x="600" y="230" width="500" height="52" />
+  <text class="step-text" x="238" y="220" text-anchor="start"><tspan x="238" dy="0">2. 过滤链进入 JWT认证</tspan><tspan x="238" dy="32">过滤器</tspan></text>
+
+  <path class="msg" d="M995 320 H1085 V375 H995" marker-end="url(#arrow)" />
+  <rect class="note" x="1095" y="322" width="430" height="52" />
+  <text class="step-text" x="1113" y="362" text-anchor="start"><tspan x="1113" dy="0">3. 提取认证头中的 Bearer 令牌</tspan></text>
+
+  <path class="msg" d="M995 395 H1085 V450 H995" marker-end="url(#arrow)" />
+  <rect class="note" x="1095" y="397" width="450" height="84" />
+  <text class="step-text" x="1113" y="437" text-anchor="start"><tspan x="1113" dy="0">4. 调用 Jwt工具 校验令牌并解析</tspan><tspan x="1113" dy="32">用户名</tspan></text>
+
+  <rect class="alt" x="80" y="485" width="1460" height="470" />
+  <rect class="note" x="95" y="492" width="92" height="38" />
+  <text class="alt-text" x="117" y="520">Alt</text>
+  <text class="alt-text" x="210" y="520">令牌有效</text>
+
+  <path class="msg" d="M995 535 H1085 V590 H995" marker-end="url(#arrow)" />
+  <rect class="note" x="1070" y="537" width="420" height="84" />
+  <text class="step-text" x="1028" y="650" text-anchor="start"><tspan x="1028" dy="0">5. 加载用户详情并写入安全上下</tspan><tspan x="1028" dy="32">文</tspan></text>
+
+  <line class="msg" x1="995" y1="640" x2="1375" y2="640" marker-end="url(#arrow)" />
+  <rect class="note" x="1010" y="610" width="440" height="84" />
+  <text class="step-text" x="948" y="748" text-anchor="start"><tspan x="948" dy="0">6. 通过过滤链后，请求进入业务控制器</tspan></text>
+
+  <path class="msg" d="M1395 690 H1480 V745 H1395" marker-end="url(#arrow)" />
+  <rect class="note" x="930" y="692" width="560" height="84" />
+  <text class="step-text" x="838" y="855" text-anchor="start"><tspan x="838" dy="0">7. 通过 @AuthenticationPrin</tspan><tspan x="838" dy="32">cipal / 当前用户解析器</tspan></text>
+
+  <rect class="alt" x="210" y="770" width="1280" height="160" />
+  <rect class="note" x="225" y="776" width="92" height="400" />
+  <text class="alt-text" x="247" y="804">Alt</text>
+  <text class="alt-text" x="345" y="804">管理员接口</text>
+
+  <line class="msg" x1="1395" y1="845" x2="560" y2="845" marker-end="url(#arrow)" />
+  <rect class="note" x="820" y="815" width="440" height="84" />
+  <text class="step-text" x="838" y="855" text-anchor="start"><tspan x="838" dy="0">8. 角色匹配则执行业务逻辑并返</tspan><tspan x="838" dy="32">回结果</tspan></text>
+
+  <line class="msg" x1="540" y1="900" x2="160" y2="900" marker-end="url(#arrow)" />
+  <rect class="note" x="220" y="870" width="340" height="52" />
+  <text class="step-text" x="243" y="814" text-anchor="start"><tspan x="243" dy="0">9. </tspan><tspan x="243" dy="32">返回</tspan><tspan x="243" dy="32"> 20</tspan><tspan x="243" dy="32">0 响</tspan><tspan x="243" dy="32">应结</tspan><tspan x="243" dy="32">果</tspan></text>
+
+  <line class="life" x1="82" y1="960" x2="1540" y2="960" />
+  <text class="alt-text" x="225" y="990">令牌缺失或失效</text>
+  <line class="msg" x1="560" y1="1000" x2="160" y2="1000" marker-end="url(#arrow)" />
+  <rect class="note" x="210" y="970" width="500" height="84" />
+  <text class="step-text" x="243" y="814" text-anchor="start"><tspan x="243" dy="0">10. </tspan><tspan x="243" dy="32">Jwt</tspan><tspan x="243" dy="32">Aut</tspan><tspan x="243" dy="32">hen</tspan><tspan x="243" dy="32">tica</tspan><tspan x="243" dy="32">tion</tspan><tspan x="243" dy="32">Ent</tspan><tspan x="243" dy="32">ryP</tspan><tspan x="243" dy="32">oint</tspan><tspan x="243" dy="32"> 返</tspan><tspan x="243" dy="32">回 4</tspan><tspan x="243" dy="32">01</tspan></text>
+</svg>

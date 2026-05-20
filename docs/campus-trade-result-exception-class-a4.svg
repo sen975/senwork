@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1754" height="1240" viewBox="0 0 1754 1240" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .class-box { fill: #ffffff; stroke: #4f81bd; stroke-width: 2.2; }
+      .class-head { fill: #eef4fb; stroke: #4f81bd; stroke-width: 2.2; }
+      .line { stroke: #4f81bd; stroke-width: 2; fill: none; }
+      .title {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 32px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .class-name {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 24px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .member {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 19px;
+        font-weight: 600;
+        fill: #000000;
+      }
+      .stereo {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 18px;
+        font-weight: 700;
+        fill: #4f81bd;
+        text-anchor: middle;
+      }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4f81bd"/>
+    </marker>
+    <marker id="triangle" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 6 L 10 0 L 10 12 z" fill="#ffffff" stroke="#4f81bd" stroke-width="1.5"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1754" height="1240"/>
+  <text class="title" x="877" y="44">Unified Result and Exception Handling Class Diagram</text>
+
+  <!-- connectors under boxes -->
+  <polyline class="line" points="320,285 320,420 150,420 150,560" marker-end="url(#arrow)"/>
+  <polyline class="line" points="320,285 320,420 585,420 585,560" marker-end="url(#arrow)"/>
+  <polyline class="line" points="1190,285 1190,395 1190,560" marker-end="url(#arrow)"/>
+  <polyline class="line" points="1190,730 1190,835 995,835 995,1040" marker-end="url(#arrow)"/>
+  <polyline class="line" points="1190,730 1190,840 1460,840 1460,1040" marker-end="url(#arrow)"/>
+  <polyline class="line" points="150,730 150,840 730,840 730,1040" marker-end="url(#arrow)"/>
+  <polyline class="line" points="585,730 585,840 1460,840 1460,1040" marker-end="url(#arrow)"/>
+
+  <!-- top -->
+  <rect class="class-box" x="90" y="110" width="460" height="175"/>
+  <rect class="class-head" x="90" y="110" width="460" height="50"/>
+  <text class="class-name" x="320" y="142">Result&lt;T&gt;</text>
+  <line class="line" x1="90" y1="160" x2="550" y2="160"/>
+  <text class="member" x="108" y="194">- code : Integer</text>
+  <text class="member" x="108" y="224">- message : String</text>
+  <text class="member" x="108" y="254">- data : T</text>
+
+  <rect class="class-box" x="960" y="110" width="460" height="175"/>
+  <rect class="class-head" x="960" y="110" width="460" height="50"/>
+  <text class="class-name" x="1190" y="142">ErrorCode</text>
+  <line class="line" x1="960" y1="160" x2="1420" y2="160"/>
+  <text class="member" x="978" y="194">+ SUCCESS(200, "操作成功")</text>
+  <text class="member" x="978" y="224">+ PARAM_ERROR(400, ...)</text>
+  <text class="member" x="978" y="254">+ INTERNAL_ERROR(500, ...)</text>
+
+  <!-- middle -->
+  <rect class="class-box" x="60" y="560" width="180" height="170"/>
+  <rect class="class-head" x="60" y="560" width="180" height="50"/>
+  <text class="class-name" x="150" y="592">Controller</text>
+  <line class="line" x1="60" y1="610" x2="240" y2="610"/>
+  <text class="member" x="78" y="646">return</text>
+  <text class="member" x="78" y="676">Result&lt;T&gt;</text>
+
+  <rect class="class-box" x="330" y="560" width="510" height="170"/>
+  <rect class="class-head" x="330" y="560" width="510" height="50"/>
+  <text class="class-name" x="585" y="592">BusinessException</text>
+  <line class="line" x1="330" y1="610" x2="840" y2="610"/>
+  <text class="member" x="348" y="646">- code : Integer</text>
+  <line class="line" x1="330" y1="666" x2="840" y2="666"/>
+  <text class="member" x="348" y="702">+ BusinessException(ErrorCode)</text>
+
+  <rect class="class-box" x="885" y="560" width="610" height="170"/>
+  <rect class="class-head" x="885" y="560" width="610" height="50"/>
+  <text class="class-name" x="1190" y="592">GlobalExceptionHandler</text>
+  <line class="line" x1="885" y1="610" x2="1495" y2="610"/>
+  <text class="member" x="903" y="646">+ handleBusinessException(...) : Result&lt;Void&gt;</text>
+  <text class="member" x="903" y="676">+ handleValidationException(...) : Result&lt;Void&gt;</text>
+  <text class="member" x="903" y="706">+ handleException(...) : Result&lt;Void&gt;</text>
+
+  <!-- bottom -->
+  <rect class="class-box" x="460" y="1040" width="540" height="170"/>
+  <rect class="class-head" x="460" y="1040" width="540" height="50"/>
+  <text class="class-name" x="730" y="1072">Validation Exception</text>
+  <line class="line" x1="460" y1="1090" x2="1000" y2="1090"/>
+  <text class="member" x="478" y="1126">MethodArgumentNotValidException</text>
+  <text class="member" x="478" y="1156">BindException</text>
+
+  <rect class="class-box" x="1190" y="1040" width="540" height="170"/>
+  <rect class="class-head" x="1190" y="1040" width="540" height="50"/>
+  <text class="class-name" x="1460" y="1072">Generic Exception</text>
+  <line class="line" x1="1190" y1="1090" x2="1730" y2="1090"/>
+  <text class="member" x="1208" y="1126">Runtime exception / system error</text>
+  <text class="member" x="1208" y="1156">falls back to 500 response</text>
+</svg>

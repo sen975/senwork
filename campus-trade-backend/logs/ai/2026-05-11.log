@@ -1,0 +1,5 @@
+[2026-05-11 16:00:02] scene=product_recommendation success=true message=AI 建议生成成功 meta={"scene":"product_recommendation","keyword":"炸锅","extra":1}
+[2026-05-11 16:00:42] scene=product_pricing success=true message=AI 建议生成成功 meta={"scene":"product_pricing","keyword":"oppo A5","extra":0}
+[2026-05-11 16:02:29] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"啊啊啊","extra":142}
+[2026-05-11 16:08:05] scene=product_recommendation success=true message=AI 建议生成成功 meta={"scene":"product_recommendation","keyword":"你是谁","extra":0}
+[2026-05-11 16:08:34] scene=product_recommendation success=true message=AI 建议生成成功 meta={"scene":"product_recommendation","keyword":"你是谁，我能买你吗？\n","extra":0}

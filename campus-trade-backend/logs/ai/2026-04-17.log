@@ -1,0 +1,12 @@
+[2026-04-17 09:03:57] scene=product_pricing success=false message=I/O error on POST request for "https://ark.cn-beijing.volces.com/api/v3/chat/completions": timeout meta={"scene":"product_pricing","keyword":"幼儿图书","extra":0}
+[2026-04-17 09:14:01] scene=product_pricing success=false message=I/O error on POST request for "https://ark.cn-beijing.volces.com/api/v3/chat/completions": timeout meta={"scene":"product_pricing","keyword":"幼儿图书","extra":0}
+[2026-04-17 09:14:46] scene=product_pricing success=false message=I/O error on POST request for "https://ark.cn-beijing.volces.com/api/v3/chat/completions": timeout meta={"scene":"product_pricing","keyword":"英语词典3500","extra":0}
+[2026-04-17 09:28:08] scene=product_pricing success=false message=I/O error on POST request for "https://ark.cn-beijing.volces.com/api/v3/chat/completions": timeout meta={"scene":"product_pricing","keyword":"英语词典3500","extra":0}
+[2026-04-17 09:37:18] scene=product_pricing success=false message=I/O error on POST request for "https://ark.cn-beijing.volces.com/api/v3/chat/completions": timeout meta={"scene":"product_pricing","keyword":"英语词典","extra":0}
+[2026-04-17 11:07:19] scene=product_pricing success=true message=AI 建议生成成功 meta={"scene":"product_pricing","keyword":"英语字典","extra":0}
+[2026-04-17 14:55:11] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"Nike 运动外套 M码","extra":5}
+[2026-04-17 15:26:59] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"高等数学同济版（上下册）","extra":3}
+[2026-04-17 15:27:02] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"机械键盘 红轴 87键","extra":2}
+[2026-04-17 15:40:56] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"小米空气炸锅 3.5L","extra":4}
+[2026-04-17 15:41:02] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"99新 iPad 9 64G WiFi版","extra":1}
+[2026-04-17 15:41:06] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"测试商品-100","extra":108}

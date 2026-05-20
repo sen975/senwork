@@ -1,0 +1,29 @@
+[2026-05-16 00:04:41] scene=order_report_review success=true message=AI ?????? meta={"scene":"order_report_review","keyword":"CT2055309356855787520","extra":28}
+[2026-05-16 00:04:48] scene=order_report_review success=true message=AI ?????? meta={"scene":"order_report_review","keyword":"CT2055309356855787520","extra":29}
+[2026-05-16 00:19:41] scene=product_recommendation success=true message=AI ?????? meta={"scene":"product_recommendation","keyword":"1","extra":2}
+[2026-05-16 00:20:25] scene=product_pricing success=true message=AI ?????? meta={"scene":"product_pricing","keyword":"oppo A5","extra":0}
+[2026-05-16 00:22:05] scene=product_audit success=true message=AI ?????? meta={"scene":"product_audit","keyword":"鼠标","extra":147}
+[2026-05-16 00:22:23] scene=product_audit success=true message=AI ?????? meta={"scene":"product_audit","keyword":"鼠标","extra":148}
+[2026-05-16 00:24:13] scene=product_audit success=true message=AI ?????? meta={"scene":"product_audit","keyword":"键盘","extra":149}
+[2026-05-16 00:24:13] scene=product_audit success=true message=AI ?????? meta={"scene":"product_audit","keyword":"键盘","extra":150}
+[2026-05-16 00:26:35] scene=product_audit success=true message=AI ?????? meta={"scene":"product_audit","keyword":"键盘","extra":149}
+[2026-05-16 00:27:17] scene=product_audit success=true message=AI ?????? meta={"scene":"product_audit","keyword":"鼠标","extra":147}
+[2026-05-16 00:33:12] scene=order_report_review success=true message=AI ?????? meta={"scene":"order_report_review","keyword":"CT2055325311111581696","extra":30}
+[2026-05-16 00:39:44] scene=product_audit success=true message=AI ?????? meta={"scene":"product_audit","keyword":"耳机","extra":151}
+[2026-05-16 00:44:51] scene=order_report_review success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout meta={"scene":"order_report_review","keyword":"CT2055328297099513856","extra":31}
+[2026-05-16 00:45:16] scene=order_report_review success=true message=AI ?????? meta={"scene":"order_report_review","keyword":"CT2055328297099513856","extra":31}
+[2026-05-16 01:25:46] scene=product_audit success=true message=AI ?????? meta={"scene":"product_audit","keyword":"耳机","extra":152}
+[2026-05-16 01:26:03] scene=product_audit success=true message=AI ?????? meta={"scene":"product_audit","keyword":"耳机","extra":152}
+[2026-05-16 01:28:35] scene=order_report_review success=true message=AI ?????? meta={"scene":"order_report_review","keyword":"CT2055339382246535168","extra":32}
+[2026-05-16 01:29:17] scene=order_report_review success=true message=AI ?????? meta={"scene":"order_report_review","keyword":"CT2055339382246535168","extra":32}
+[2026-05-16 01:29:29] scene=order_report_review success=true message=AI ?????? meta={"scene":"order_report_review","keyword":"CT2055339382246535168","extra":32}
+[2026-05-16 02:36:12] scene=product_audit success=true message=AI ?????? meta={"scene":"product_audit","keyword":"鼠标","extra":153}
+[2026-05-16 02:38:16] scene=product_audit success=true message=AI ?????? meta={"scene":"product_audit","keyword":"键盘","extra":154}
+[2026-05-16 02:39:24] scene=product_audit success=true message=AI ?????? meta={"scene":"product_audit","keyword":"B耳机测试","extra":155}
+[2026-05-16 02:45:11] scene=order_report_review success=true message=AI ?????? meta={"scene":"order_report_review","keyword":"CT2055358579580178432","extra":34}
+[2026-05-16 02:48:22] scene=product_recommendation success=true message=AI ?????? meta={"scene":"product_recommendation","keyword":"想要一个键盘","extra":0}
+[2026-05-16 02:48:39] scene=product_recommendation success=true message=AI ?????? meta={"scene":"product_recommendation","keyword":"想要一个耳机","extra":0}
+[2026-05-16 02:48:51] scene=product_audit success=true message=AI ?????? meta={"scene":"product_audit","keyword":"B耳机测试","extra":155}
+[2026-05-16 02:49:07] scene=product_recommendation success=true message=AI ?????? meta={"scene":"product_recommendation","keyword":"想要一个耳机","extra":0}
+[2026-05-16 02:49:34] scene=product_recommendation success=true message=AI ?????? meta={"scene":"product_recommendation","keyword":"耳机","extra":2}
+[2026-05-16 02:50:19] scene=product_pricing success=true message=AI ?????? meta={"scene":"product_pricing","keyword":"oppo A5","extra":0}

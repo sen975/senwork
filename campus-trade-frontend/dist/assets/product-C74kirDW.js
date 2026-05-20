@@ -1,0 +1,1 @@
+const e="/placeholder.jpg";function n(r){if(!r)return[];try{const t=JSON.parse(r);return Array.isArray(t)?t.filter(Boolean):[]}catch{return[]}}function a(r){return n(r)[0]||e}function o(r){const t=n(r);return t.length>0?t:[e]}export{o as a,a as g};

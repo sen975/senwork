@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1754" height="1240" viewBox="0 0 1754 1240" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .class-box { fill: #ffffff; stroke: #4f81bd; stroke-width: 2.4; }
+      .class-head { fill: #eef4fb; stroke: #4f81bd; stroke-width: 2.4; }
+      .line { stroke: #4f81bd; stroke-width: 2.1; fill: none; }
+      .title {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 38px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .class-name {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 30px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .member {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 24px;
+        font-weight: 600;
+        fill: #000000;
+      }
+      .stereo {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 22px;
+        font-weight: 700;
+        fill: #4f81bd;
+        text-anchor: middle;
+      }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4f81bd"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1754" height="1240"/>
+  <text class="title" x="877" y="44">AI Assistance Module Class Diagram</text>
+
+  <!-- connectors under boxes -->
+  <polyline class="line" points="260,285 260,400 495,400 495,560" marker-end="url(#arrow)"/>
+  <polyline class="line" points="877,290 877,400 495,400 495,560" marker-end="url(#arrow)"/>
+  <polyline class="line" points="1490,285 1490,400 1220,400 1220,560" marker-end="url(#arrow)"/>
+  <polyline class="line" points="495,730 495,860 260,860 260,1040" marker-end="url(#arrow)"/>
+  <polyline class="line" points="1220,730 1220,860 877,860 877,1040" marker-end="url(#arrow)"/>
+  <polyline class="line" points="1220,730 1220,860 1490,860 1490,1040" marker-end="url(#arrow)"/>
+
+  <!-- top -->
+  <rect class="class-box" x="60" y="110" width="400" height="175"/>
+  <rect class="class-head" x="60" y="110" width="400" height="54"/>
+  <text class="class-name" x="260" y="145">AiProperties</text>
+  <line class="line" x1="60" y1="164" x2="460" y2="164"/>
+  <text class="member" x="80" y="205">- enabled : boolean</text>
+  <text class="member" x="80" y="240">- apiUrl / model</text>
+  <text class="member" x="80" y="275">- timeoutMs / maxTokens</text>
+
+  <rect class="class-box" x="617" y="110" width="520" height="180"/>
+  <rect class="class-head" x="617" y="110" width="520" height="54"/>
+  <text class="stereo" x="877" y="140">&lt;&lt;interface&gt;&gt;</text>
+  <text class="class-name" x="877" y="182">ProductService</text>
+  <line class="line" x1="617" y1="202" x2="1137" y2="202"/>
+  <text class="member" x="637" y="243">+ listAiReferenceProducts(...)</text>
+  <text class="member" x="637" y="278">+ getProductPage(...)</text>
+
+  <rect class="class-box" x="1270" y="110" width="440" height="175"/>
+  <rect class="class-head" x="1270" y="110" width="440" height="54"/>
+  <text class="stereo" x="1490" y="140">&lt;&lt;interface&gt;&gt;</text>
+  <text class="class-name" x="1490" y="182">AiAssistantService</text>
+  <line class="line" x1="1270" y1="202" x2="1710" y2="202"/>
+  <text class="member" x="1290" y="243">+ recommendProducts(...)</text>
+  <text class="member" x="1290" y="278">+ buildPricingSuggestion(...)</text>
+
+  <!-- middle -->
+  <rect class="class-box" x="170" y="560" width="650" height="170"/>
+  <rect class="class-head" x="170" y="560" width="650" height="54"/>
+  <text class="class-name" x="495" y="595">AiCustomerServiceController</text>
+  <line class="line" x1="170" y1="614" x2="820" y2="614"/>
+  <text class="member" x="190" y="655">- aiAssistantService : AiAssistantService</text>
+  <text class="member" x="190" y="690">- productService : ProductService</text>
+
+  <rect class="class-box" x="910" y="560" width="620" height="170"/>
+  <rect class="class-head" x="910" y="560" width="620" height="54"/>
+  <text class="class-name" x="1220" y="595">AiAssistantServiceImpl</text>
+  <line class="line" x1="910" y1="614" x2="1530" y2="614"/>
+  <text class="member" x="930" y="655">- aiProperties : AiProperties</text>
+  <text class="member" x="930" y="690">- aiRestTemplate / objectMapper</text>
+
+  <!-- bottom -->
+  <rect class="class-box" x="60" y="1040" width="400" height="170"/>
+  <rect class="class-head" x="60" y="1040" width="400" height="54"/>
+  <text class="class-name" x="260" y="1075">AiChatRequestDTO</text>
+  <line class="line" x1="60" y1="1094" x2="460" y2="1094"/>
+  <text class="member" x="80" y="1135">message / category / limit</text>
+  <text class="member" x="80" y="1170">for recommendation input</text>
+
+  <rect class="class-box" x="647" y="1040" width="460" height="170"/>
+  <rect class="class-head" x="647" y="1040" width="460" height="54"/>
+  <text class="class-name" x="877" y="1075">AiPricingDTO</text>
+  <line class="line" x1="647" y1="1094" x2="1107" y2="1094"/>
+  <text class="member" x="667" y="1135">title / description / category</text>
+  <text class="member" x="667" y="1170">for pricing input</text>
+
+  <rect class="class-box" x="1260" y="1040" width="460" height="170"/>
+  <rect class="class-head" x="1260" y="1040" width="460" height="54"/>
+  <text class="class-name" x="1490" y="1075">AiSuggestionResponse</text>
+  <line class="line" x1="1260" y1="1094" x2="1720" y2="1094"/>
+  <text class="member" x="1280" y="1135">success / title / summary</text>
+  <text class="member" x="1280" y="1170">suggestion / reason</text>
+</svg>

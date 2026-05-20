@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, initial-scale=1.0">
+  <title>推荐不是自由生成，而是站内检索后解释</title>
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <style></style>
+</head>
+<body>
+  <div class="page">
+    <div class="bg-orb bg-orb--one"></div>
+    <div class="bg-orb bg-orb--two"></div>
+    <div class="bg-grid"></div>
+    <header class="chrome">
+      <div class="chrome__left">
+        <span class="eyebrow">场景一</span>
+      </div>
+      <div class="chrome__right">07 / 20</div>
+    </header>
+    
+      <section class="title-block ">
+        <p class="overline">AI 技术设计</p>
+        <h1 class="title">推荐不是自由生成，而是站内检索后解释</h1>
+        <p class="subtitle">我限制模型只能在候选商品里做选择，避免编造站外商品和虚假链接。</p>
+      </section>
+    
+    <main class="content ">
+      
+      <div class="grid grid-2">
+        <div class="stack">
+          <div class="code-panel">
+            你是校园二手交易平台导购助手。<br>
+            你只能基于给定候选商品推荐，不能编造商品。<br><br>
+            输出格式：<br>
+            SUMMARY: 一句话总结<br>
+            ANSWER: 自然语言回复<br>
+            RECOMMEND: 商品ID|推荐理由
+          </div>
+          
+    <div class="card">
+      <h3>输入约束</h3>
+      <p>message / category / conditionLevel / limit<br>先由 ProductService 找到站内候选集。</p>
+    </div>
+  
+        </div>
+        <div class="stack">
+          
+    <div class="card">
+      <h3>我做的关键点</h3>
+      <p>把商品 ID 锁定在候选集里，模型只负责排序和解释，不负责“编商品”。</p>
+    </div>
+  
+          
+    <div class="card">
+      <h3>返回结果</h3>
+      <p>summary + answer + products 数组，前端直接渲染推荐卡片和跳转链接。</p>
+    </div>
+  
+          
+    <div class="card">
+      <h3>防幻觉</h3>
+      <p>如果推荐项没有命中候选集，就自动回退到站内前排商品。</p>
+    </div>
+  
+        </div>
+      </div>
+    
+    </main>
+    <footer class="page-footer">
+      <span>校园二手交易平台 · AI 设计版</span>
+      <span>07</span>
+    </footer>
+    <aside class="speaker-notes">这一页要强调“推荐质量”不是靠模型发散，而是靠候选约束和格式协议。</aside>
+  </div>
+</body>
+</html>

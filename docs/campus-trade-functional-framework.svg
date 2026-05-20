@@ -1,0 +1,223 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="430" viewBox="0 0 1600 430" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .line { stroke: #000000; stroke-width: 2.2; fill: none; }
+      .box { fill: #ffffff; stroke: #000000; stroke-width: 2.2; }
+      .root-text {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .root-subtext {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 18px;
+        font-weight: 600;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .module-text {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 17px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .child-text {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 13px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="430" />
+
+  <rect class="box" x="650" y="18" width="300" height="72" rx="4" ry="4" />
+  <text class="root-text" x="800" y="48">校园二手交易平台</text>
+  <text class="root-subtext" x="800" y="76">功能导向分析框架</text>
+
+  <line class="line" x1="800" y1="90" x2="800" y2="128" />
+  <line class="line" x1="117" y1="128" x2="1482" y2="128" />
+
+  <line class="line" x1="117" y1="128" x2="117" y2="150" />
+  <line class="line" x1="312" y1="128" x2="312" y2="150" />
+  <line class="line" x1="507" y1="128" x2="507" y2="150" />
+  <line class="line" x1="702" y1="128" x2="702" y2="150" />
+  <line class="line" x1="897" y1="128" x2="897" y2="150" />
+  <line class="line" x1="1092" y1="128" x2="1092" y2="150" />
+  <line class="line" x1="1287" y1="128" x2="1287" y2="150" />
+  <line class="line" x1="1482" y1="128" x2="1482" y2="150" />
+
+  <rect class="box" x="37" y="150" width="160" height="62" rx="4" ry="4" />
+  <text class="module-text" x="117" y="188">用户管理模块</text>
+
+  <rect class="box" x="232" y="150" width="160" height="62" rx="4" ry="4" />
+  <text class="module-text" x="312" y="188">商品展示模块</text>
+
+  <rect class="box" x="427" y="150" width="160" height="62" rx="4" ry="4" />
+  <text class="module-text" x="507" y="188">采购需求模块</text>
+
+  <rect class="box" x="622" y="150" width="160" height="62" rx="4" ry="4" />
+  <text class="module-text" x="702" y="188">在线交流模块</text>
+
+  <rect class="box" x="817" y="150" width="160" height="62" rx="4" ry="4" />
+  <text class="module-text" x="897" y="188">订单管理模块</text>
+
+  <rect class="box" x="1012" y="150" width="160" height="62" rx="4" ry="4" />
+  <text class="module-text" x="1092" y="188">客户服务模块</text>
+
+  <rect class="box" x="1207" y="150" width="160" height="62" rx="4" ry="4" />
+  <text class="module-text" x="1287" y="188">后台运维模块</text>
+
+  <rect class="box" x="1402" y="150" width="160" height="62" rx="4" ry="4" />
+  <text class="module-text" x="1482" y="188">智能辅助模块</text>
+
+  <line class="line" x1="117" y1="212" x2="117" y2="242" />
+  <line class="line" x1="47" y1="242" x2="187" y2="242" />
+  <line class="line" x1="67" y1="242" x2="67" y2="264" />
+  <line class="line" x1="117" y1="242" x2="117" y2="264" />
+  <line class="line" x1="167" y1="242" x2="167" y2="264" />
+
+  <rect class="box" x="42" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="67" y="317">注册</text>
+  <text class="child-text" x="67" y="337">登录</text>
+
+  <rect class="box" x="92" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="117" y="317">校园</text>
+  <text class="child-text" x="117" y="337">认证</text>
+
+  <rect class="box" x="142" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="167" y="317">个人</text>
+  <text class="child-text" x="167" y="337">资料</text>
+
+  <line class="line" x1="312" y1="212" x2="312" y2="242" />
+  <line class="line" x1="242" y1="242" x2="382" y2="242" />
+  <line class="line" x1="262" y1="242" x2="262" y2="264" />
+  <line class="line" x1="312" y1="242" x2="312" y2="264" />
+  <line class="line" x1="362" y1="242" x2="362" y2="264" />
+
+  <rect class="box" x="237" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="262" y="317">商品</text>
+  <text class="child-text" x="262" y="337">发布</text>
+
+  <rect class="box" x="287" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="312" y="317">商品</text>
+  <text class="child-text" x="312" y="337">浏览</text>
+
+  <rect class="box" x="337" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="362" y="317">商品</text>
+  <text class="child-text" x="362" y="337">详情</text>
+
+  <line class="line" x1="507" y1="212" x2="507" y2="242" />
+  <line class="line" x1="437" y1="242" x2="577" y2="242" />
+  <line class="line" x1="457" y1="242" x2="457" y2="264" />
+  <line class="line" x1="507" y1="242" x2="507" y2="264" />
+  <line class="line" x1="557" y1="242" x2="557" y2="264" />
+
+  <rect class="box" x="432" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="457" y="317">需求</text>
+  <text class="child-text" x="457" y="337">发布</text>
+
+  <rect class="box" x="482" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="507" y="317">需求</text>
+  <text class="child-text" x="507" y="337">浏览</text>
+
+  <rect class="box" x="532" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="557" y="317">需求</text>
+  <text class="child-text" x="557" y="337">详情</text>
+
+  <line class="line" x1="702" y1="212" x2="702" y2="242" />
+  <line class="line" x1="632" y1="242" x2="772" y2="242" />
+  <line class="line" x1="652" y1="242" x2="652" y2="264" />
+  <line class="line" x1="702" y1="242" x2="702" y2="264" />
+  <line class="line" x1="752" y1="242" x2="752" y2="264" />
+
+  <rect class="box" x="627" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="652" y="317">会话</text>
+  <text class="child-text" x="652" y="337">创建</text>
+
+  <rect class="box" x="677" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="702" y="317">实时</text>
+  <text class="child-text" x="702" y="337">聊天</text>
+
+  <rect class="box" x="727" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="752" y="317">消息</text>
+  <text class="child-text" x="752" y="337">已读</text>
+
+  <line class="line" x1="897" y1="212" x2="897" y2="242" />
+  <line class="line" x1="827" y1="242" x2="967" y2="242" />
+  <line class="line" x1="847" y1="242" x2="847" y2="264" />
+  <line class="line" x1="897" y1="242" x2="897" y2="264" />
+  <line class="line" x1="947" y1="242" x2="947" y2="264" />
+
+  <rect class="box" x="822" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="847" y="317">订单</text>
+  <text class="child-text" x="847" y="337">创建</text>
+
+  <rect class="box" x="872" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="897" y="317">支付</text>
+  <text class="child-text" x="897" y="337">确认</text>
+
+  <rect class="box" x="922" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="947" y="317">退款</text>
+  <text class="child-text" x="947" y="337">处理</text>
+
+  <line class="line" x1="1092" y1="212" x2="1092" y2="242" />
+  <line class="line" x1="1022" y1="242" x2="1162" y2="242" />
+  <line class="line" x1="1042" y1="242" x2="1042" y2="264" />
+  <line class="line" x1="1092" y1="242" x2="1092" y2="264" />
+  <line class="line" x1="1142" y1="242" x2="1142" y2="264" />
+
+  <rect class="box" x="1017" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="1042" y="317">举报</text>
+  <text class="child-text" x="1042" y="337">提交</text>
+
+  <rect class="box" x="1067" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="1092" y="317">申诉</text>
+  <text class="child-text" x="1092" y="337">反馈</text>
+
+  <rect class="box" x="1117" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="1142" y="317">结果</text>
+  <text class="child-text" x="1142" y="337">查询</text>
+
+  <line class="line" x1="1287" y1="212" x2="1287" y2="242" />
+  <line class="line" x1="1217" y1="242" x2="1357" y2="242" />
+  <line class="line" x1="1237" y1="242" x2="1237" y2="264" />
+  <line class="line" x1="1287" y1="242" x2="1287" y2="264" />
+  <line class="line" x1="1337" y1="242" x2="1337" y2="264" />
+
+  <rect class="box" x="1212" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="1237" y="317">用户</text>
+  <text class="child-text" x="1237" y="337">审核</text>
+
+  <rect class="box" x="1262" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="1287" y="317">商品</text>
+  <text class="child-text" x="1287" y="337">审核</text>
+
+  <rect class="box" x="1312" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="1337" y="317">投诉</text>
+  <text class="child-text" x="1337" y="337">处理</text>
+
+  <line class="line" x1="1482" y1="212" x2="1482" y2="242" />
+  <line class="line" x1="1412" y1="242" x2="1552" y2="242" />
+  <line class="line" x1="1432" y1="242" x2="1432" y2="264" />
+  <line class="line" x1="1482" y1="242" x2="1482" y2="264" />
+  <line class="line" x1="1532" y1="242" x2="1532" y2="264" />
+
+  <rect class="box" x="1407" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="1432" y="317">智能</text>
+  <text class="child-text" x="1432" y="337">推荐</text>
+
+  <rect class="box" x="1457" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="1482" y="317">定价</text>
+  <text class="child-text" x="1482" y="337">建议</text>
+
+  <rect class="box" x="1507" y="264" width="50" height="118" rx="3" ry="3" />
+  <text class="child-text" x="1532" y="317">AI</text>
+  <text class="child-text" x="1532" y="337">审核</text>
+</svg>

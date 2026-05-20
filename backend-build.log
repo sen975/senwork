@@ -1,0 +1,33 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.campustrade:campus-trade >--------------------
+[INFO] Building campus-trade 1.0.0
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) @ campus-trade ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.11.0:compile (default-compile) @ campus-trade ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:testResources (default-testResources) @ campus-trade ---
+[INFO] skip non existing resourceDirectory d:\homework\campus-trade-backend\src\test\resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.11.0:testCompile (default-testCompile) @ campus-trade ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- maven-surefire-plugin:3.1.2:test (default-test) @ campus-trade ---
+[INFO] 
+[INFO] --- maven-jar-plugin:3.3.0:jar (default-jar) @ campus-trade ---
+[INFO] Building jar: d:\homework\campus-trade-backend\target\campus-trade-1.0.0.jar
+[INFO] 
+[INFO] --- spring-boot-maven-plugin:3.2.0:repackage (repackage) @ campus-trade ---
+[INFO] Replacing main artifact d:\homework\campus-trade-backend\target\campus-trade-1.0.0.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to d:\homework\campus-trade-backend\target\campus-trade-1.0.0.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  1.865 s
+[INFO] Finished at: 2026-04-13T20:45:30+08:00
+[INFO] ------------------------------------------------------------------------

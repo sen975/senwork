@@ -1,0 +1,76 @@
+spring:
+  application:
+    name: campus-trade
+
+  config:
+    import: optional:file:../.env[.properties],optional:file:.env[.properties]
+
+  datasource:
+    url: jdbc:mysql://${DB_HOST:localhost}:${DB_PORT:3306}/${DB_NAME:campus_trade}?useUnicode=true&characterEncoding=utf8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:password}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  data:
+    redis:
+      host: ${REDIS_HOST:localhost}
+      port: ${REDIS_PORT:6379}
+      password: ${REDIS_PASSWORD:}
+      database: ${REDIS_DATABASE:0}
+      timeout: ${REDIS_TIMEOUT:3000ms}
+
+    elasticsearch:
+      cluster-nodes: ${ELASTICSEARCH_NODES:localhost:9200}
+
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 50MB
+
+server:
+  port: ${SERVER_PORT:8081}
+
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
+  type-aliases-package: com.campustrade.entity
+  global-config:
+    db-config:
+      id-type: auto
+      logic-delete-field: deleted
+      logic-delete-value: 1
+      logic-not-delete-value: 0
+  configuration:
+    map-underscore-to-camel-case: true
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+
+jwt:
+  secret: ${JWT_SECRET:campusTradeSecretKeyForJwtTokenGeneration2024VeryLongSecretKey}
+  expiration: ${JWT_EXPIRATION:604800000}
+
+minio:
+  endpoint: ${MINIO_ENDPOINT:http://localhost:9000}
+  access-key: ${MINIO_ACCESS_KEY:minioadmin}
+  secret-key: ${MINIO_SECRET_KEY:minioadmin}
+  bucket-name: ${MINIO_BUCKET_NAME:campus-trade}
+
+file:
+  upload-dir: ${FILE_UPLOAD_DIR:uploads}
+
+ai:
+  enabled: ${AI_ENABLED:false}
+  api-url: ${AI_API_URL:}
+  api-key: ${AI_API_KEY:sk-5a65ec96884632a728fb4f12be4b74182dc372e96ff34cbcf333214733b88f5b}
+  api-key-path: ${AI_API_KEY_PATH:}
+  model: ${AI_MODEL:}
+  timeout-ms: ${AI_TIMEOUT_MS:20000}
+  connect-timeout-ms: ${AI_CONNECT_TIMEOUT_MS:5000}
+  read-timeout-ms: ${AI_READ_TIMEOUT_MS:${AI_TIMEOUT_MS:20000}}
+  retry-count: ${AI_RETRY_COUNT:1}
+  retry-backoff-ms: ${AI_RETRY_BACKOFF_MS:600}
+  max-tokens: ${AI_MAX_TOKENS:1200}
+  log-dir: ${AI_LOG_DIR:logs/ai}
+
+logging:
+  level:
+    com.campustrade: debug
+    org.springframework.security: info

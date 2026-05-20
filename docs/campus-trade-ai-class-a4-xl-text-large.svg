@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3508" height="2480" viewBox="0 0 3508 2480" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .class-box { fill: #ffffff; stroke: #4f81bd; stroke-width: 5; }
+      .class-head { fill: #eef4fb; stroke: #4f81bd; stroke-width: 5; }
+      .line { stroke: #4f81bd; stroke-width: 5; fill: none; stroke-linejoin: round; stroke-linecap: round; }
+      .title { font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif; font-size: 95px; font-weight: 700; fill: #000000; text-anchor: middle; }
+      .class-name { font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif; font-size: 74px; font-weight: 700; fill: #000000; text-anchor: middle; }
+      .member { font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif; font-size: 56px; font-weight: 600; fill: #000000; }
+      .stereo { font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif; font-size: 52px; font-weight: 700; fill: #4f81bd; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect class="bg" x="0" y="0" width="3508" height="2480"/>
+  <text class="title" x="1754.0" y="120">AI Assistance Module Class Diagram</text>
+  <polyline class="line" points="520,610 520,800 990,800 990,1120"/>
+  <path class="line" d="M 962 1064 L 990 1120 L 1018 1064"/>
+  <polyline class="line" points="1754,630 1754,800 990,800 990,1120"/>
+  <path class="line" d="M 962 1064 L 990 1120 L 1018 1064"/>
+  <polyline class="line" points="2980,610 2980,800 2440,800 2440,1120"/>
+  <path class="line" d="M 2412 1064 L 2440 1120 L 2468 1064"/>
+  <polyline class="line" points="990,1490 990,1720 520,1720 520,2080"/>
+  <path class="line" d="M 492 2024 L 520 2080 L 548 2024"/>
+  <polyline class="line" points="2440,1490 2440,1720 1754,1720 1754,2080"/>
+  <path class="line" d="M 1726 2024 L 1754 2080 L 1782 2024"/>
+  <polyline class="line" points="2440,1490 2440,1720 2980,1720 2980,2080"/>
+  <path class="line" d="M 2952 2024 L 2980 2080 L 3008 2024"/>
+  <rect class="class-box" x="120" y="220" width="800" height="390" rx="14" ry="14"/>
+  <rect class="class-head" x="120" y="220" width="800" height="120" rx="14" ry="14"/>
+  <text class="class-name" x="520.0" y="306">AiProperties</text>
+  <line class="line" x1="120" y1="354" x2="920" y2="354"/>
+  <text class="member" x="156" y="416">- enabled : boolean</text>
+  <text class="member" x="156" y="490">- apiUrl / model</text>
+  <text class="member" x="156" y="564">- timeoutMs / maxTokens</text>
+  <rect class="class-box" x="1234" y="220" width="1040" height="410" rx="14" ry="14"/>
+  <rect class="class-head" x="1234" y="220" width="1040" height="120" rx="14" ry="14"/>
+  <text class="stereo" x="1754.0" y="282">&lt;&lt;interface&gt;&gt;</text>
+  <text class="class-name" x="1754.0" y="338">ProductService</text>
+  <line class="line" x1="1234" y1="364" x2="2274" y2="364"/>
+  <text class="member" x="1270" y="426">+ listAiReferenceProducts(...)</text>
+  <text class="member" x="1270" y="500">+ getProductPage(...)</text>
+  <rect class="class-box" x="2540" y="220" width="880" height="390" rx="14" ry="14"/>
+  <rect class="class-head" x="2540" y="220" width="880" height="120" rx="14" ry="14"/>
+  <text class="stereo" x="2980.0" y="282">&lt;&lt;interface&gt;&gt;</text>
+  <text class="class-name" x="2980.0" y="338">AiAssistantService</text>
+  <line class="line" x1="2540" y1="364" x2="3420" y2="364"/>
+  <text class="member" x="2576" y="426">+ recommendProducts(...)</text>
+  <text class="member" x="2576" y="500">+ buildPricingSuggestion(...)</text>
+  <rect class="class-box" x="340" y="1120" width="1300" height="370" rx="14" ry="14"/>
+  <rect class="class-head" x="340" y="1120" width="1300" height="118" rx="14" ry="14"/>
+  <text class="class-name" x="990.0" y="1206">AiCustomerServiceController</text>
+  <line class="line" x1="340" y1="1252" x2="1640" y2="1252"/>
+  <text class="member" x="376" y="1314">- aiAssistantService : AiAssistantService</text>
+  <text class="member" x="376" y="1388">- productService : ProductService</text>
+  <rect class="class-box" x="1820" y="1120" width="1240" height="370" rx="14" ry="14"/>
+  <rect class="class-head" x="1820" y="1120" width="1240" height="118" rx="14" ry="14"/>
+  <text class="class-name" x="2440.0" y="1206">AiAssistantServiceImpl</text>
+  <line class="line" x1="1820" y1="1252" x2="3060" y2="1252"/>
+  <text class="member" x="1856" y="1314">- aiProperties : AiProperties</text>
+  <text class="member" x="1856" y="1388">- aiRestTemplate / objectMapper</text>
+  <rect class="class-box" x="120" y="2080" width="800" height="330" rx="14" ry="14"/>
+  <rect class="class-head" x="120" y="2080" width="800" height="112" rx="14" ry="14"/>
+  <text class="class-name" x="520.0" y="2166">AiChatRequestDTO</text>
+  <line class="line" x1="120" y1="2206" x2="920" y2="2206"/>
+  <text class="member" x="156" y="2268">message / category / limit</text>
+  <text class="member" x="156" y="2342">for recommendation input</text>
+  <rect class="class-box" x="1294" y="2080" width="920" height="330" rx="14" ry="14"/>
+  <rect class="class-head" x="1294" y="2080" width="920" height="112" rx="14" ry="14"/>
+  <text class="class-name" x="1754.0" y="2166">AiPricingDTO</text>
+  <line class="line" x1="1294" y1="2206" x2="2214" y2="2206"/>
+  <text class="member" x="1330" y="2268">title / description / category</text>
+  <text class="member" x="1330" y="2342">for pricing input</text>
+  <rect class="class-box" x="2520" y="2080" width="920" height="330" rx="14" ry="14"/>
+  <rect class="class-head" x="2520" y="2080" width="920" height="112" rx="14" ry="14"/>
+  <text class="class-name" x="2980.0" y="2166">AiSuggestionResponse</text>
+  <line class="line" x1="2520" y1="2206" x2="3440" y2="2206"/>
+  <text class="member" x="2556" y="2268">success / title / summary</text>
+  <text class="member" x="2556" y="2342">suggestion / reason</text>
+</svg>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, initial-scale=1.0">
+  <title>AI 是业务层里的统一能力</title>
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <style></style>
+</head>
+<body>
+  <div class="page">
+    <div class="bg-orb bg-orb--one"></div>
+    <div class="bg-orb bg-orb--two"></div>
+    <div class="bg-grid"></div>
+    <header class="chrome">
+      <div class="chrome__left">
+        <span class="eyebrow">AI 放在系统哪里</span>
+      </div>
+      <div class="chrome__right">04 / 20</div>
+    </header>
+    
+      <section class="title-block ">
+        <p class="overline">AI 技术设计</p>
+        <h1 class="title">AI 是业务层里的统一能力</h1>
+        <p class="subtitle">不是单独起一个“聊天页面”，而是嵌入商品、订单和投诉这些真实业务节点。</p>
+      </section>
+    
+    <main class="content content-wide">
+      
+      <div class="split">
+        <div class="img-panel">
+          <div class="img-panel__caption">Architecture</div>
+          <img src="../../docs/campus-trade-architecture.png" alt="system architecture">
+        </div>
+        <div class="stack">
+          
+    <div class="card">
+      <h3>展示层</h3>
+      <p>用户交易前台、管理后台、AI 客服页和 Swagger 文档。</p>
+    </div>
+  
+          
+    <div class="card">
+      <h3>应用层</h3>
+      <p>JWT 鉴权、Controller 路由、WebSocket 入口、统一异常处理。</p>
+    </div>
+  
+          
+    <div class="card">
+      <h3>业务层</h3>
+      <p>商品、求购、聊天、订单、投诉与 AI 辅助服务协同运行。</p>
+    </div>
+  
+          
+    <div class="card">
+      <h3>存储层</h3>
+      <p>MySQL / Redis / MinIO / Elasticsearch 作为数据与资源底座。</p>
+    </div>
+  
+        </div>
+      </div>
+    
+    </main>
+    <footer class="page-footer">
+      <span>校园二手交易平台 · AI 设计版</span>
+      <span>04</span>
+    </footer>
+    <aside class="speaker-notes">通过架构图把 AI 放到业务层中间位置，而不是独立弹出一个 demo 页面。</aside>
+  </div>
+</body>
+</html>

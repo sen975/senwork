@@ -1,0 +1,1 @@
+import{k as t,f as u}from"./index-8VsHKZsB.js";function n(){const o=u(),s=t();return{goToUserProfile:r=>{var e;if(r){if(r===((e=s.userInfo)==null?void 0:e.id)){o.push("/profile");return}o.push(`/users/${r}`)}}}}export{n as u};

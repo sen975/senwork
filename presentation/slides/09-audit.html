@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, initial-scale=1.0">
+  <title>商品审核做成三态，而不是二值判断</title>
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <style></style>
+</head>
+<body>
+  <div class="page">
+    <div class="bg-orb bg-orb--one"></div>
+    <div class="bg-orb bg-orb--two"></div>
+    <div class="bg-grid"></div>
+    <header class="chrome">
+      <div class="chrome__left">
+        <span class="eyebrow">场景三</span>
+      </div>
+      <div class="chrome__right">09 / 20</div>
+    </header>
+    
+      <section class="title-block ">
+        <p class="overline">AI 技术设计</p>
+        <h1 class="title">商品审核做成三态，而不是二值判断</h1>
+        <p class="subtitle">我没有只做“过 / 不过”，而是保留 REVIEW 给人工复核，避免模型过度自信。</p>
+      </section>
+    
+    <main class="content ">
+      
+      <div class="grid grid-3">
+        
+    <div class="card decision-card">
+      <div class="decision-pill">APPROVE</div>
+      <p>商品正常、描述充分、价格合理，可上架。</p>
+    </div>
+  
+        
+    <div class="card decision-card">
+      <div class="decision-pill">REJECT</div>
+      <p>明显违规、风险高或不适合校园交易。</p>
+    </div>
+  
+        
+    <div class="card decision-card">
+      <div class="decision-pill">REVIEW</div>
+      <p>信息不足或风险不确定，转人工复核。</p>
+    </div>
+  
+      </div>
+      <div class="grid grid-2" style="margin-top:18px">
+        
+    <div class="card">
+      <h3>审核输入</h3>
+      <p>title / description / price / originalPrice / category / conditionLevel / tradeLocation / seller credit</p>
+    </div>
+  
+        
+    <div class="card">
+      <h3>输出协议</h3>
+      <p>DECISION / SUMMARY / REASON<br>程序按前缀解析，而不是让前端猜模型意思。</p>
+    </div>
+  
+      </div>
+    
+    </main>
+    <footer class="page-footer">
+      <span>校园二手交易平台 · AI 设计版</span>
+      <span>09</span>
+    </footer>
+    <aside class="speaker-notes">审核场景最适合讲“AI + 人工复核”，体现我对治理链路的理解。</aside>
+  </div>
+</body>
+</html>

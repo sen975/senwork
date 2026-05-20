@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, initial-scale=1.0">
+  <title>AI 调用链路是有约束的</title>
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <style></style>
+</head>
+<body>
+  <div class="page">
+    <div class="bg-orb bg-orb--one"></div>
+    <div class="bg-orb bg-orb--two"></div>
+    <div class="bg-grid"></div>
+    <header class="chrome">
+      <div class="chrome__left">
+        <span class="eyebrow">先检索，再生成</span>
+      </div>
+      <div class="chrome__right">06 / 20</div>
+    </header>
+    
+      <section class="title-block ">
+        <p class="overline">AI 技术设计</p>
+        <h1 class="title">AI 调用链路是有约束的</h1>
+        <p class="subtitle">推荐和定价都不是把 prompt 直接丢给模型，而是先筛站内候选，再让模型解释。</p>
+      </section>
+    
+    <main class="content content-wide">
+      
+      <div class="split">
+        <div class="img-panel">
+          <div class="img-panel__caption">AI Sequence</div>
+          <img src="../../docs/07-ai-sequence.png" alt="ai sequence diagram">
+        </div>
+        <div class="stack">
+          
+    <div class="step">
+      <div class="step__num">1</div>
+      <h3>前端提交请求</h3>
+      <p>用户输入需求、分类、成色或原价。</p>
+    </div>
+  
+          
+    <div class="step">
+      <div class="step__num">2</div>
+      <h3>业务层先检索</h3>
+      <p>ProductService 先拿到站内参考商品或候选商品。</p>
+    </div>
+  
+          
+    <div class="step">
+      <div class="step__num">3</div>
+      <h3>模型生成</h3>
+      <p>AiAssistantServiceImpl 组装 prompt 并调用模型 API。</p>
+    </div>
+  
+          
+    <div class="step">
+      <div class="step__num">4</div>
+      <h3>结构化返回</h3>
+      <p>解析文本后封装成 DTO，再返回给前端展示。</p>
+    </div>
+  
+        </div>
+      </div>
+    
+    </main>
+    <footer class="page-footer">
+      <span>校园二手交易平台 · AI 设计版</span>
+      <span>06</span>
+    </footer>
+    <aside class="speaker-notes">这一页把“先检索再生成”的核心思想讲出来，后面所有 AI 场景都沿用它。</aside>
+  </div>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, initial-scale=1.0">
+  <title>防幻觉的关键是把边界写进系统里</title>
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <style></style>
+</head>
+<body>
+  <div class="page">
+    <div class="bg-orb bg-orb--one"></div>
+    <div class="bg-orb bg-orb--two"></div>
+    <div class="bg-grid"></div>
+    <header class="chrome">
+      <div class="chrome__left">
+        <span class="eyebrow">业务边界</span>
+      </div>
+      <div class="chrome__right">12 / 20</div>
+    </header>
+    
+      <section class="title-block ">
+        <p class="overline">AI 技术设计</p>
+        <h1 class="title">防幻觉的关键是把边界写进系统里</h1>
+        <p class="subtitle">我让模型只做解释，不让它决定数据来源；所有商品 ID 都必须来自候选集。</p>
+      </section>
+    
+    <main class="content ">
+      
+      <div class="grid grid-4">
+        
+    <div class="card">
+      <h3>只用站内候选</h3>
+      <p>推荐结果只允许返回 ProductService 预先筛选出来的商品。</p>
+    </div>
+  
+        
+    <div class="card">
+      <h3>不编造商品</h3>
+      <p>模型不能生成站外链接、虚构商品或不存在的 ID。</p>
+    </div>
+  
+        
+    <div class="card">
+      <h3>候选过滤</h3>
+      <p>返回时再做一次 productId 校验，没命中就丢弃。</p>
+    </div>
+  
+        
+    <div class="card">
+      <h3>结果回退</h3>
+      <p>没有有效推荐时，直接返回站内前排商品。</p>
+    </div>
+  
+      </div>
+      <div class="callout">我的做法不是“让模型更聪明”，而是“让模型更守规矩”。</div>
+    
+    </main>
+    <footer class="page-footer">
+      <span>校园二手交易平台 · AI 设计版</span>
+      <span>12</span>
+    </footer>
+    <aside class="speaker-notes">这里要讲清楚：AI 能力的边界是系统设计的一部分，不是提示词里一句话就能解决的。</aside>
+  </div>
+</body>
+</html>

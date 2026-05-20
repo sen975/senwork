@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, initial-scale=1.0">
+  <title>把 AI 做成可配置、可测试的模块</title>
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <style></style>
+</head>
+<body>
+  <div class="page">
+    <div class="bg-orb bg-orb--one"></div>
+    <div class="bg-orb bg-orb--two"></div>
+    <div class="bg-grid"></div>
+    <header class="chrome">
+      <div class="chrome__left">
+        <span class="eyebrow">工程化落地</span>
+      </div>
+      <div class="chrome__right">14 / 20</div>
+    </header>
+    
+      <section class="title-block ">
+        <p class="overline">AI 技术设计</p>
+        <h1 class="title">把 AI 做成可配置、可测试的模块</h1>
+        <p class="subtitle">模型地址、Key、超时、最大 token、日志目录都从配置里读，测试里也把各种边界场景补齐了。</p>
+      </section>
+    
+    <main class="content ">
+      
+      <div class="grid grid-2">
+        
+    <div class="card">
+      <h3>AiProperties</h3>
+      <p>enabled / apiUrl / apiKey / apiKeyPath / model / timeoutMs / maxTokens / logDir</p>
+    </div>
+  
+        
+    <div class="card">
+      <h3>测试覆盖</h3>
+      <p>输出文本解析、Key 文件加载、top-level output_text、异常 payload fallback。</p>
+    </div>
+  
+        
+    <div class="card">
+      <h3>日志</h3>
+      <p>按场景写入日志文件，便于排查 prompt 和模型响应问题。</p>
+    </div>
+  
+        
+    <div class="card">
+      <h3>我关注的点</h3>
+      <p>AI 不仅要“能跑”，还要能定位、能恢复、能回归测试。</p>
+    </div>
+  
+      </div>
+    
+    </main>
+    <footer class="page-footer">
+      <span>校园二手交易平台 · AI 设计版</span>
+      <span>14</span>
+    </footer>
+    <aside class="speaker-notes">这里强调工程化：配置化、可测试、可观察，是 AI 能上线的前提。</aside>
+  </div>
+</body>
+</html>

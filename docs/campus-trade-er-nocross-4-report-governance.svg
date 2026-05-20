@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #fff; }
+      .entity, .attr, .rel { fill: #fff; stroke: #000; stroke-width: 3.2; }
+      .line { stroke: #000; stroke-width: 2.8; fill: none; }
+      .title { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 50px; font-weight: 700; fill: #000; text-anchor: middle; }
+      .entity-text { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 42px; font-weight: 700; fill: #000; text-anchor: middle; }
+      .attr-text { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 32px; font-weight: 700; fill: #000; text-anchor: middle; }
+      .rel-text { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 34px; font-weight: 700; fill: #000; text-anchor: middle; }
+      .card { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 38px; font-weight: 700; fill: #000; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1000" />
+  <text class="title" x="800" y="58">举报与治理 E-R 子图</text>
+
+  <rect class="entity" x="670" y="405" width="280" height="105" />
+  <text class="entity-text" x="810" y="472">举报</text>
+  <ellipse class="attr" cx="810" cy="310" rx="115" ry="40" />
+  <text class="attr-text" x="810" y="321">举报ID</text>
+  <line class="line" x1="810" y1="350" x2="810" y2="405" />
+  <ellipse class="attr" cx="545" cy="390" rx="95" ry="40" />
+  <text class="attr-text" x="545" y="401">原因</text>
+  <line class="line" x1="640" y1="400" x2="670" y2="425" />
+  <ellipse class="attr" cx="1075" cy="390" rx="95" ry="40" />
+  <text class="attr-text" x="1075" y="401">状态</text>
+  <line class="line" x1="980" y1="400" x2="950" y2="425" />
+  <ellipse class="attr" cx="545" cy="550" rx="130" ry="40" />
+  <text class="attr-text" x="545" y="561">处理结果</text>
+  <line class="line" x1="650" y1="530" x2="670" y2="495" />
+  <ellipse class="attr" cx="1075" cy="550" rx="130" ry="40" />
+  <text class="attr-text" x="1075" y="561">处理来源</text>
+  <line class="line" x1="970" y1="530" x2="950" y2="495" />
+
+  <rect class="entity" x="105" y="160" width="250" height="100" />
+  <text class="entity-text" x="230" y="224">用户</text>
+  <ellipse class="attr" cx="230" cy="85" rx="110" ry="40" />
+  <text class="attr-text" x="230" y="96">用户ID</text>
+  <line class="line" x1="230" y1="125" x2="230" y2="160" />
+
+  <polygon class="rel" points="465,165 545,215 465,265 385,215" />
+  <text class="rel-text" x="465" y="228">提交</text>
+  <line class="line" x1="355" y1="210" x2="385" y2="215" />
+  <polyline class="line" points="545,215 670,215 670,420" />
+  <text class="card" x="375" y="198">1</text>
+  <text class="card" x="645" y="390">n</text>
+
+  <polygon class="rel" points="465,325 545,375 465,425 385,375" />
+  <text class="rel-text" x="465" y="388">被举报</text>
+  <polyline class="line" points="355,235 385,235 385,375" />
+  <polyline class="line" points="545,375 625,375 625,460 670,460" />
+  <text class="card" x="375" y="358">1</text>
+  <text class="card" x="645" y="445">n</text>
+
+  <rect class="entity" x="105" y="710" width="250" height="100" />
+  <text class="entity-text" x="230" y="774">管理员</text>
+  <ellipse class="attr" cx="230" cy="890" rx="130" ry="40" />
+  <text class="attr-text" x="230" y="901">管理员ID</text>
+  <line class="line" x1="230" y1="850" x2="230" y2="810" />
+
+  <polygon class="rel" points="465,690 545,740 465,790 385,740" />
+  <text class="rel-text" x="465" y="753">处理</text>
+  <line class="line" x1="355" y1="760" x2="385" y2="740" />
+  <polyline class="line" points="545,740 670,740 670,495" />
+  <text class="card" x="375" y="778">1</text>
+  <text class="card" x="645" y="535">n</text>
+
+  <rect class="entity" x="1260" y="120" width="250" height="100" />
+  <text class="entity-text" x="1385" y="184">订单</text>
+  <ellipse class="attr" cx="1385" cy="50" rx="110" ry="40" />
+  <text class="attr-text" x="1385" y="61">订单ID</text>
+  <line class="line" x1="1385" y1="90" x2="1385" y2="120" />
+  <polygon class="rel" points="1135,170 1215,220 1135,270 1055,220" />
+  <text class="rel-text" x="1135" y="233">关联</text>
+  <line class="line" x1="1260" y1="170" x2="1215" y2="220" />
+  <polyline class="line" points="1055,220 950,220 950,420" />
+  <text class="card" x="1245" y="155">1</text>
+  <text class="card" x="975" y="395">n</text>
+
+  <rect class="entity" x="1260" y="410" width="250" height="100" />
+  <text class="entity-text" x="1385" y="474">商品</text>
+  <ellipse class="attr" cx="1385" cy="330" rx="110" ry="40" />
+  <text class="attr-text" x="1385" y="341">商品ID</text>
+  <line class="line" x1="1385" y1="370" x2="1385" y2="410" />
+  <polygon class="rel" points="1135,410 1215,460 1135,510 1055,460" />
+  <text class="rel-text" x="1135" y="473">关联</text>
+  <line class="line" x1="1260" y1="460" x2="1215" y2="460" />
+  <line class="line" x1="1055" y1="460" x2="950" y2="460" />
+  <text class="card" x="1245" y="445">1</text>
+  <text class="card" x="980" y="445">n</text>
+
+  <rect class="entity" x="1260" y="710" width="250" height="100" />
+  <text class="entity-text" x="1385" y="774">求购</text>
+  <ellipse class="attr" cx="1385" cy="895" rx="110" ry="40" />
+  <text class="attr-text" x="1385" y="906">求购ID</text>
+  <line class="line" x1="1385" y1="855" x2="1385" y2="810" />
+  <polygon class="rel" points="1135,660 1215,710 1135,760 1055,710" />
+  <text class="rel-text" x="1135" y="723">关联</text>
+  <line class="line" x1="1260" y1="760" x2="1215" y2="710" />
+  <polyline class="line" points="1055,710 950,710 950,500" />
+  <text class="card" x="1245" y="780">1</text>
+  <text class="card" x="975" y="535">n</text>
+
+  <g id="relation-overlays">
+    <polygon class="rel" points="465,165 545,215 465,265 385,215" />
+    <text class="rel-text" x="465" y="228">提交</text>
+    <polygon class="rel" points="465,325 545,375 465,425 385,375" />
+    <text class="rel-text" x="465" y="388">被举报</text>
+    <polygon class="rel" points="465,690 545,740 465,790 385,740" />
+    <text class="rel-text" x="465" y="753">处理</text>
+    <polygon class="rel" points="1135,170 1215,220 1135,270 1055,220" />
+    <text class="rel-text" x="1135" y="233">关联</text>
+    <polygon class="rel" points="1135,410 1215,460 1135,510 1055,460" />
+    <text class="rel-text" x="1135" y="473">关联</text>
+    <polygon class="rel" points="1135,660 1215,710 1135,760 1055,710" />
+    <text class="rel-text" x="1135" y="723">关联</text>
+  </g>
+
+  <g id="entity-overlays">
+    <rect class="entity" x="670" y="405" width="280" height="105" />
+    <text class="entity-text" x="810" y="472">举报</text>
+    <rect class="entity" x="105" y="160" width="250" height="100" />
+    <text class="entity-text" x="230" y="224">用户</text>
+    <rect class="entity" x="105" y="710" width="250" height="100" />
+    <text class="entity-text" x="230" y="774">管理员</text>
+    <rect class="entity" x="1260" y="120" width="250" height="100" />
+    <text class="entity-text" x="1385" y="184">订单</text>
+    <rect class="entity" x="1260" y="410" width="250" height="100" />
+    <text class="entity-text" x="1385" y="474">商品</text>
+    <rect class="entity" x="1260" y="710" width="250" height="100" />
+    <text class="entity-text" x="1385" y="774">求购</text>
+  </g>
+</svg>

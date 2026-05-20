@@ -1,0 +1,1 @@
+import{C as o}from"./index-8VsHKZsB.js";function m(t,a="common"){const e=new FormData;return e.append("file",t),e.append("folder",a),o({url:"/files/images",method:"post",data:e,headers:{"Content-Type":"multipart/form-data"},timeout:3e4})}export{m as u};

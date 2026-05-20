@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1754" height="1240" viewBox="0 0 1754 1240" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .head { fill: #ffffff; stroke: #000000; stroke-width: 2.2; }
+      .life { stroke: #555555; stroke-width: 1.8; stroke-dasharray: 8 8; }
+      .act { fill: #ffffff; stroke: #000000; stroke-width: 2; }
+      .msg { stroke: #000000; stroke-width: 2.1; fill: none; }
+      .note { fill: #ffffff; stroke: #000000; stroke-width: 1.5; }
+      .alt { fill: none; stroke: #000000; stroke-width: 2; }
+      .class-box { fill: #ffffff; stroke: #4f81bd; stroke-width: 2.2; }
+      .class-head { fill: #eef4fb; stroke: #4f81bd; stroke-width: 2.2; }
+      .line { stroke: #4f81bd; stroke-width: 2.1; fill: none; }
+      .title {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 38px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .head-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 27px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .step-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #000000;
+      }
+      .alt-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #000000;
+      }
+      .class-name {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .member {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 20px;
+        font-weight: 600;
+        fill: #000000;
+      }
+      .label {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 18px;
+        font-weight: 700;
+        fill: #4f81bd;
+      }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000000" />
+    </marker>
+    <marker id="bluearrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4f81bd" />
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1754" height="1240" />
+  <text class="title" x="877" y="44">即时聊天与订单协同时序图</text>
+  <rect class="head" x="50" y="78" width="250" height="64" />
+  <text class="head-text" x="175" y="106">用户</text>
+  <line class="life" x1="175" y1="142" x2="175" y2="1170" />
+  <rect class="head" x="401" y="78" width="250" height="64" />
+  <text class="head-text" x="526" y="106">ChatController</text>
+  <line class="life" x1="526" y1="142" x2="526" y2="1170" />
+  <rect class="head" x="752" y="78" width="250" height="64" />
+  <text class="head-text" x="877" y="106">ChatServiceImpl</text>
+  <line class="life" x1="877" y1="142" x2="877" y2="1170" />
+  <rect class="head" x="1102" y="78" width="250" height="64" />
+  <text class="head-text" x="1227" y="106">WebSocketController</text>
+  <line class="life" x1="1227" y1="142" x2="1227" y2="1170" />
+  <rect class="head" x="1453" y="78" width="250" height="64" />
+  <text class="head-text" x="1578" y="106">OrderServiceImpl</text>
+  <line class="life" x1="1578" y1="142" x2="1578" y2="1170" />
+  <rect class="act" x="516" y="180" width="20" height="850" />
+  <rect class="act" x="867" y="260" width="20" height="540" />
+  <rect class="act" x="1217" y="560" width="20" height="160" />
+  <rect class="act" x="1568" y="760" width="20" height="180" />
+  <line class="msg" x1="175" y1="220" x2="526" y2="220" marker-end="url(#arrow)" />
+  <rect class="note" x="185" y="188" width="330" height="80" />
+  <text class="step-text" x="203" y="226" text-anchor="start"><tspan x="203" dy="0">1. 发起私聊并创建聊天</tspan><tspan x="203" dy="32">室</tspan></text>
+  <line class="msg" x1="526" y1="300" x2="877" y2="300" marker-end="url(#arrow)" />
+  <rect class="note" x="521" y="268" width="360" height="80" />
+  <text class="step-text" x="539" y="306" text-anchor="start"><tspan x="539" dy="0">2. 创建聊天室并返回聊天</tspan><tspan x="539" dy="32">数据</tspan></text>
+  <line class="msg" x1="175" y1="560" x2="1227" y2="560" marker-end="url(#arrow)" />
+  <rect class="note" x="526" y="528" width="350" height="80" />
+  <text class="step-text" x="544" y="566" text-anchor="start"><tspan x="544" dy="0">3. 建立 WebSocket 并</tspan><tspan x="544" dy="32">发送消息</tspan></text>
+  <line class="msg" x1="1227" y1="640" x2="877" y2="640" marker-end="url(#arrow)" />
+  <rect class="note" x="922" y="608" width="260" height="80" />
+  <text class="step-text" x="940" y="646" text-anchor="start"><tspan x="940" dy="0">4. 消息落库并广</tspan><tspan x="940" dy="32">播</tspan></text>
+  <line class="msg" x1="175" y1="780" x2="526" y2="780" marker-end="url(#arrow)" />
+  <rect class="note" x="200" y="748" width="300" height="52" />
+  <text class="step-text" x="218" y="788" text-anchor="start"><tspan x="218" dy="0">5. 提交订单创建请求</tspan></text>
+  <line class="msg" x1="526" y1="860" x2="1578" y2="860" marker-end="url(#arrow)" />
+  <rect class="note" x="877" y="828" width="350" height="80" />
+  <text class="step-text" x="895" y="866" text-anchor="start"><tspan x="895" dy="0">6. 创建订单并写入交易信</tspan><tspan x="895" dy="32">息</tspan></text>
+  <line class="msg" x1="1578" y1="940" x2="526" y2="940" marker-end="url(#arrow)" />
+  <rect class="note" x="927" y="908" width="250" height="52" />
+  <text class="step-text" x="945" y="948" text-anchor="start"><tspan x="945" dy="0">7. 返回订单结果</tspan></text>
+  <line class="msg" x1="526" y1="1020" x2="175" y2="1020" marker-end="url(#arrow)" />
+  <rect class="note" x="205" y="988" width="290" height="80" />
+  <text class="step-text" x="223" y="1026" text-anchor="start"><tspan x="223" dy="0">8. 前台进入付款流</tspan><tspan x="223" dy="32">程</tspan></text>
+</svg>

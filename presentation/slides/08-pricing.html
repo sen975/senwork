@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, initial-scale=1.0">
+  <title>定价把 AI 建议和规则兜底结合起来</title>
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <style></style>
+</head>
+<body>
+  <div class="page">
+    <div class="bg-orb bg-orb--one"></div>
+    <div class="bg-orb bg-orb--two"></div>
+    <div class="bg-grid"></div>
+    <header class="chrome">
+      <div class="chrome__left">
+        <span class="eyebrow">场景二</span>
+      </div>
+      <div class="chrome__right">08 / 20</div>
+    </header>
+    
+      <section class="title-block ">
+        <p class="overline">AI 技术设计</p>
+        <h1 class="title">定价把 AI 建议和规则兜底结合起来</h1>
+        <p class="subtitle">模型负责给解释，规则负责保底，最终给出一个可发布、可理解的价格区间。</p>
+      </section>
+    
+    <main class="content ">
+      
+      <div class="grid grid-2">
+        <div class="stack">
+          
+    <div class="card">
+      <h3>AI 输入</h3>
+      <p>标题、描述、分类、成色、原价、卖家信誉分、站内参考商品。</p>
+    </div>
+  
+          
+    <div class="card">
+      <h3>输出</h3>
+      <p>建议价格区间、推荐发布价、2-3 条理由、1 条出售建议。</p>
+    </div>
+  
+          <div class="callout">推荐价 = 原价 × 成色系数 × 信用修正；区间 = 推荐价 × [0.95, 1.08]</div>
+        </div>
+        <div class="card card--accent">
+          <h3>规则兜底</h3>
+          <div class="tag-row" style="margin:14px 0 18px">
+            <span class="chip">全新 0.80</span>
+            <span class="chip">几乎全新 0.72</span>
+            <span class="chip">轻微痕迹 0.62</span>
+            <span class="chip">明显痕迹 0.50</span>
+          </div>
+          <p class="card-note">如果 AI 超时或异常，就直接返回规则估价结果，保证卖家至少能拿到一个可用答案。</p>
+        </div>
+      </div>
+    
+    </main>
+    <footer class="page-footer">
+      <span>校园二手交易平台 · AI 设计版</span>
+      <span>08</span>
+    </footer>
+    <aside class="speaker-notes">这页重点讲我把 AI 输出和规则估价结合，避免“模型一挂就没法用”。</aside>
+  </div>
+</body>
+</html>

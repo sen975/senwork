@@ -1,0 +1,7 @@
+com\campustrade\service\PurchaseRequestService.class
+com\campustrade\controller\PurchaseRequestController.class
+com\campustrade\service\impl\ChatServiceImpl.class
+com\campustrade\service\impl\FileStorageServiceImpl.class
+com\campustrade\service\impl\PurchaseRequestServiceImpl.class
+com\campustrade\controller\ChatController.class
+com\campustrade\service\ChatService.class

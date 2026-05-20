@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1754" height="1240" viewBox="0 0 1754 1240" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .head { fill: #ffffff; stroke: #000000; stroke-width: 2.2; }
+      .life { stroke: #555555; stroke-width: 1.8; stroke-dasharray: 8 8; }
+      .act { fill: #ffffff; stroke: #000000; stroke-width: 2; }
+      .msg { stroke: #000000; stroke-width: 2.1; fill: none; }
+      .note { fill: #ffffff; stroke: #000000; stroke-width: 1.5; }
+      .alt { fill: none; stroke: #000000; stroke-width: 2; }
+      .class-box { fill: #ffffff; stroke: #4f81bd; stroke-width: 2.2; }
+      .class-head { fill: #eef4fb; stroke: #4f81bd; stroke-width: 2.2; }
+      .line { stroke: #4f81bd; stroke-width: 2.1; fill: none; }
+      .title {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 38px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .head-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 27px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .step-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #000000;
+      }
+      .alt-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #000000;
+      }
+      .class-name {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .member {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 20px;
+        font-weight: 700;
+        fill: #000000;
+      }
+      .label {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 18px;
+        font-weight: 700;
+        fill: #4f81bd;
+      }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000000" />
+    </marker>
+    <marker id="bluearrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4f81bd" />
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1754" height="1240" />
+  <text class="title" x="877" y="44">求购发布与浏览时序图</text>
+  <rect class="head" x="142" y="78" width="300" height="64" />
+  <text class="head-text" x="292" y="106">用户</text>
+  <line class="life" x1="292" y1="142" x2="292" y2="1170" />
+  <rect class="head" x="682" y="78" width="390" height="64" />
+  <text class="head-text" x="877" y="106">PurchaseRequest控制器</text>
+  <line class="life" x1="877" y1="142" x2="877" y2="1170" />
+  <rect class="head" x="1266" y="78" width="390" height="64" />
+  <text class="head-text" x="1461" y="106">PurchaseRequest服务层Impl</text>
+  <line class="life" x1="1461" y1="142" x2="1461" y2="1170" />
+  <rect class="act" x="867" y="180" width="20" height="760" />
+  <rect class="act" x="1451" y="260" width="20" height="620" />
+  <line class="msg" x1="292" y1="220" x2="877" y2="220" marker-end="url(#arrow)" />
+  <rect class="note" x="434" y="188" width="300" height="52" />
+  <text class="step-text" x="452" y="228" text-anchor="start"><tspan x="452" dy="0">1. 用户提交求购信息</tspan></text>
+  <line class="msg" x1="877" y1="300" x2="1461" y2="300" marker-end="url(#arrow)" />
+  <rect class="note" x="954" y="268" width="430" height="80" />
+  <text class="step-text" x="972" y="306" text-anchor="start"><tspan x="972" dy="0">2. 创建求购记录并设置 ACTIV</tspan><tspan x="972" dy="32">E 状态</tspan></text>
+  <line class="msg" x1="1461" y1="390" x2="877" y2="390" marker-end="url(#arrow)" />
+  <rect class="note" x="1039" y="358" width="260" height="52" />
+  <text class="step-text" x="1057" y="398" text-anchor="start"><tspan x="1057" dy="0">3. 返回发布结果</tspan></text>
+  <line class="msg" x1="877" y1="470" x2="292" y2="470" marker-end="url(#arrow)" />
+  <rect class="note" x="429" y="438" width="310" height="52" />
+  <text class="step-text" x="447" y="478" text-anchor="start"><tspan x="447" dy="0">4. 前台显示发布成功</tspan></text>
+  <line class="msg" x1="292" y1="650" x2="877" y2="650" marker-end="url(#arrow)" />
+  <rect class="note" x="409" y="618" width="350" height="80" />
+  <text class="step-text" x="427" y="656" text-anchor="start"><tspan x="427" dy="0">5. 请求求购列表或详情数</tspan><tspan x="427" dy="32">据</tspan></text>
+  <line class="msg" x1="877" y1="730" x2="1461" y2="730" marker-end="url(#arrow)" />
+  <rect class="note" x="974" y="698" width="390" height="52" />
+  <text class="step-text" x="992" y="738" text-anchor="start"><tspan x="992" dy="0">6. 分页查询并累加浏览次数</tspan></text>
+  <line class="msg" x1="1461" y1="810" x2="877" y2="810" marker-end="url(#arrow)" />
+  <rect class="note" x="1039" y="778" width="260" height="52" />
+  <text class="step-text" x="1057" y="818" text-anchor="start"><tspan x="1057" dy="0">7. 返回分页结果</tspan></text>
+  <line class="msg" x1="877" y1="890" x2="292" y2="890" marker-end="url(#arrow)" />
+  <rect class="note" x="429" y="858" width="310" height="80" />
+  <text class="step-text" x="447" y="896" text-anchor="start"><tspan x="447" dy="0">8. 前台渲染列表与详</tspan><tspan x="447" dy="32">情</tspan></text>
+</svg>

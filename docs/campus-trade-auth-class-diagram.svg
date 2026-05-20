@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2300" height="1500" viewBox="0 0 2300 1500" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .class-box { fill: #ffffff; stroke: #4f81bd; stroke-width: 2.8; }
+      .class-head { fill: #eef4fb; stroke: #4f81bd; stroke-width: 2.8; }
+      .line { stroke: #4f81bd; stroke-width: 2.4; fill: none; }
+      .impl { stroke: #4f81bd; stroke-width: 2.4; stroke-dasharray: 10 8; fill: none; }
+      .title {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 44px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .class-name {
+        font-family: "Consolas", "Microsoft YaHei", sans-serif;
+        font-size: 30px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .member {
+        font-family: "Consolas", "Microsoft YaHei", sans-serif;
+        font-size: 24px;
+        font-weight: 600;
+        fill: #000000;
+      }
+      .stereo {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        fill: #4f81bd;
+        text-anchor: middle;
+      }
+      .label {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 22px;
+        font-weight: 700;
+        fill: #4f81bd;
+      }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4f81bd"/>
+    </marker>
+    <marker id="triangle" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M 0 6 L 10 0 L 10 12 z" fill="#ffffff" stroke="#4f81bd" stroke-width="1.8"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="2300" height="1500"/>
+  <text class="title" x="1150" y="52">统一安全认证模块类图</text>
+
+  <!-- connectors first -->
+  <line class="line" x1="1150" y1="390" x2="1150" y2="560" marker-end="url(#arrow)"/>
+  <text class="label" x="1166" y="490">inject</text>
+
+  <polyline class="line" points="790,685 690,685 690,250 600,250" marker-end="url(#arrow)"/>
+  <text class="label" x="710" y="470">use</text>
+
+  <line class="line" x1="1550" y1="685" x2="1660" y2="685" marker-end="url(#arrow)"/>
+  <text class="label" x="1582" y="666">load</text>
+
+  <polyline class="impl" points="1940,560 1940,320" marker-end="url(#triangle)"/>
+
+  <polyline class="line" points="710,640 710,430 1950,430 1950,320" marker-end="url(#arrow)"/>
+  <text class="label" x="1160" y="412">service</text>
+
+  <polyline class="line" points="710,760 980,760 980,1165 1170,1165" marker-end="url(#arrow)"/>
+  <text class="label" x="1000" y="990">resolver</text>
+
+  <polyline class="line" points="1790,1180 2250,1180 2250,220 2200,220" marker-end="url(#arrow)"/>
+  <text class="label" x="2180" y="720">service</text>
+
+  <!-- class boxes after connectors so lines stay behind -->
+  <rect class="class-box" x="80" y="130" width="520" height="240"/>
+  <rect class="class-head" x="80" y="130" width="520" height="62"/>
+  <text class="class-name" x="340" y="170">JwtUtils</text>
+  <line class="line" x1="80" y1="192" x2="600" y2="192"/>
+  <text class="member" x="104" y="234">- secret : String</text>
+  <text class="member" x="104" y="270">- expiration : Long</text>
+  <line class="line" x1="80" y1="292" x2="600" y2="292"/>
+  <text class="member" x="104" y="334">+ generateToken(...) : String</text>
+  <text class="member" x="104" y="370">+ validateToken(...) : boolean</text>
+
+  <rect class="class-box" x="760" y="100" width="780" height="290"/>
+  <rect class="class-head" x="760" y="100" width="780" height="62"/>
+  <text class="class-name" x="1150" y="140">SecurityConfig</text>
+  <line class="line" x1="760" y1="162" x2="1540" y2="162"/>
+  <text class="member" x="784" y="206">+ passwordEncoder() : PasswordEncoder</text>
+  <text class="member" x="784" y="242">+ authenticationManager(...) : AuthenticationManager</text>
+  <line class="line" x1="760" y1="266" x2="1540" y2="266"/>
+  <text class="member" x="784" y="310">+ filterChain(...) : SecurityFilterChain</text>
+  <text class="member" x="784" y="346">+ corsConfigurationSource() : CorsConfigurationSource</text>
+
+  <rect class="class-box" x="1700" y="120" width="500" height="200"/>
+  <rect class="class-head" x="1700" y="120" width="500" height="62"/>
+  <text class="stereo" x="1950" y="154">&lt;&lt;interface&gt;&gt;</text>
+  <text class="class-name" x="1950" y="198">UserService</text>
+  <line class="line" x1="1700" y1="220" x2="2200" y2="220"/>
+  <text class="member" x="1724" y="264">+ register(...) : User</text>
+  <text class="member" x="1724" y="300">+ login(...) : User</text>
+
+  <rect class="class-box" x="90" y="520" width="620" height="290"/>
+  <rect class="class-head" x="90" y="520" width="620" height="62"/>
+  <text class="class-name" x="400" y="560">AuthController</text>
+  <line class="line" x1="90" y1="582" x2="710" y2="582"/>
+  <text class="member" x="114" y="624">- userService : UserService</text>
+  <text class="member" x="114" y="660">- currentUserResolver : CurrentUserResolver</text>
+  <line class="line" x1="90" y1="684" x2="710" y2="684"/>
+  <text class="member" x="114" y="726">+ register(...) : Result&lt;User&gt;</text>
+  <text class="member" x="114" y="762">+ login(...) : Result&lt;User&gt;</text>
+
+  <rect class="class-box" x="790" y="560" width="760" height="250"/>
+  <rect class="class-head" x="790" y="560" width="760" height="62"/>
+  <text class="class-name" x="1170" y="600">JwtAuthenticationFilter</text>
+  <line class="line" x1="790" y1="622" x2="1550" y2="622"/>
+  <text class="member" x="814" y="664">- jwtUtils : JwtUtils</text>
+  <text class="member" x="814" y="700">- userDetailsService : UserDetailsServiceImpl</text>
+  <line class="line" x1="790" y1="724" x2="1550" y2="724"/>
+  <text class="member" x="814" y="766">+ doFilterInternal(...) : void</text>
+
+  <rect class="class-box" x="1660" y="560" width="560" height="230"/>
+  <rect class="class-head" x="1660" y="560" width="560" height="62"/>
+  <text class="class-name" x="1940" y="600">UserDetailsServiceImpl</text>
+  <line class="line" x1="1660" y1="622" x2="2220" y2="622"/>
+  <text class="member" x="1684" y="664">- userService : UserService</text>
+  <line class="line" x1="1660" y1="686" x2="2220" y2="686"/>
+  <text class="member" x="1684" y="728">+ loadUserByUsername(...) : UserDetails</text>
+
+  <rect class="class-box" x="1170" y="1040" width="620" height="250"/>
+  <rect class="class-head" x="1170" y="1040" width="620" height="62"/>
+  <text class="class-name" x="1480" y="1080">CurrentUserResolver</text>
+  <line class="line" x1="1170" y1="1102" x2="1790" y2="1102"/>
+  <text class="member" x="1194" y="1144">- userService : UserService</text>
+  <line class="line" x1="1170" y1="1168" x2="1790" y2="1168"/>
+  <text class="member" x="1194" y="1210">+ requireUser(...) : User</text>
+  <text class="member" x="1194" y="1246">+ resolveUser(...) : User</text>
+</svg>

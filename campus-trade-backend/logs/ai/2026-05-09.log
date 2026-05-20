@@ -1,0 +1,12 @@
+[2026-05-09 12:45:38] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"罗技GPW二代无线鼠标","extra":140}
+[2026-05-09 12:46:36] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"罗技GPW二代无线鼠标","extra":140}
+[2026-05-09 13:28:59] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"罗技GPW二代无线鼠标","extra":140}
+[2026-05-09 13:31:19] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"罗技GPW二代无线鼠标","extra":140}
+[2026-05-09 14:36:32] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"罗技GPW二代无线鼠标","extra":140}
+[2026-05-09 14:36:48] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"罗技GPW二代无线鼠标","extra":140}
+[2026-05-09 14:45:09] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"罗技GPW二代无线鼠标","extra":140}
+[2026-05-09 14:48:22] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"罗技GPW二代无线鼠标","extra":140}
+[2026-05-09 14:57:56] scene=product_audit success=false message=I/O error on POST request for "https://www.fhl.mom/v1/responses": timeout meta={"scene":"product_audit","keyword":"罗技GPW二代无线鼠标","extra":140}
+[2026-05-09 15:05:13] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"罗技GPW二代无线鼠标","extra":140}
+[2026-05-09 21:03:18] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"耳机","extra":141}
+[2026-05-09 21:09:20] scene=product_audit success=true message=AI 建议生成成功 meta={"scene":"product_audit","keyword":"耳机","extra":141}

@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1220" viewBox="0 0 1800 1220" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .head { fill: #ffffff; stroke: #000000; stroke-width: 2.4; }
+      .life { stroke: #555555; stroke-width: 2; stroke-dasharray: 8 8; }
+      .act { fill: #ffffff; stroke: #000000; stroke-width: 2.1; }
+      .msg { stroke: #000000; stroke-width: 2.3; fill: none; }
+      .note { fill: #ffffff; stroke: #000000; stroke-width: 1.6; }
+      .alt { fill: none; stroke: #000000; stroke-width: 2; }
+      .title {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 38px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .head-text {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .step-text {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 26px;
+        font-weight: 600;
+        fill: #000000;
+      }
+      .alt-text {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #000000;
+      }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000000" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1800" height="1220" />
+  <text class="title" x="900" y="48">WebSocket 鉴权与消息订阅时序图</text>
+
+  
+  <rect class="head" x="40" y="78" width="230" height="64" />
+  <text class="head-text" x="155" y="118">前端用户</text>
+
+  <rect class="head" x="345" y="78" width="360" height="70" />
+  <text class="head-text" x="525" y="108">WebSocketConfig</text>
+  <text class="head-text" x="525" y="136">/ STOMP Endpoint</text>
+
+  <rect class="head" x="775" y="78" width="420" height="70" />
+  <text class="head-text" x="985" y="108">WebSocketAuthChannelInterceptor</text>
+  <text class="head-text" x="985" y="136">/ Inbound Channel</text>
+
+  <rect class="head" x="1265" y="78" width="270" height="70" />
+  <text class="head-text" x="1400" y="108">JwtUtils</text>
+  <text class="head-text" x="1400" y="136">/ UserService</text>
+
+  <rect class="head" x="1585" y="78" width="180" height="70" />
+  <text class="head-text" x="1675" y="108">WebSocket</text>
+  <text class="head-text" x="1675" y="136">Controller</text>
+
+  
+  <line class="life" x1="155" y1="142" x2="155" y2="1160" />
+  <line class="life" x1="525" y1="148" x2="525" y2="1160" />
+  <line class="life" x1="985" y1="148" x2="985" y2="1160" />
+  <line class="life" x1="1400" y1="148" x2="1400" y2="1160" />
+  <line class="life" x1="1675" y1="148" x2="1675" y2="1160" />
+
+  
+  <rect class="act" x="515" y="180" width="20" height="760" />
+  <rect class="act" x="975" y="255" width="20" height="565" />
+  <rect class="act" x="1390" y="350" width="20" height="185" />
+  <rect class="act" x="1665" y="735" width="20" height="120" />
+
+  
+  <line class="msg" x1="155" y1="215" x2="515" y2="215" marker-end="url(#arrow)" />
+  <rect class="note" x="215" y="185" width="420" height="80" />
+  <text class="step-text" x="233" y="223" text-anchor="start"><tspan x="233" dy="0">1. 客户端连接 /ws，并发送 S</tspan><tspan x="233" dy="32">TOMP CONNECT</tspan></text>
+
+  
+  <line class="msg" x1="535" y1="275" x2="975" y2="275" marker-end="url(#arrow)" />
+  <rect class="note" x="615" y="245" width="380" height="80" />
+  <text class="step-text" x="633" y="283" text-anchor="start"><tspan x="633" dy="0">2. 入站通道进入 WebSock</tspan><tspan x="633" dy="32">et 鉴权拦截器</tspan></text>
+
+  
+  <path class="msg" d="M995 335 H1095 V395 H995" marker-end="url(#arrow)" />
+  <rect class="note" x="1110" y="340" width="455" height="50" />
+  <text class="step-text" x="1053" y="418" text-anchor="start"><tspan x="1053" dy="0">3. 提取 CONNECT 帧中的 Aut</tspan><tspan x="1053" dy="32">horization 头</tspan></text>
+
+  
+  <line class="msg" x1="995" y1="410" x2="1390" y2="410" marker-end="url(#arrow)" />
+  <rect class="note" x="1035" y="380" width="440" height="80" />
+  <text class="step-text" x="1053" y="418" text-anchor="start"><tspan x="1053" dy="0">4. 调用 JwtUtils 校验 JWT 并</tspan><tspan x="1053" dy="32">解析用户名</tspan></text>
+
+  
+  <rect class="alt" x="60" y="470" width="1680" height="620" />
+  <rect class="note" x="76" y="482" width="90" height="38" />
+  <text class="alt-text" x="98" y="509">Alt</text>
+  <text class="alt-text" x="190" y="509">令牌有效</text>
+
+  
+  <line class="msg" x1="995" y1="525" x2="1390" y2="525" marker-end="url(#arrow)" />
+  <rect class="note" x="1040" y="495" width="405" height="80" />
+  <text class="step-text" x="1058" y="533" text-anchor="start"><tspan x="1058" dy="0">5. 查询用户信息并恢复 Princ</tspan><tspan x="1058" dy="32">ipal 身份</tspan></text>
+
+  
+  <path class="msg" d="M995 590 H1095 V650 H995" marker-end="url(#arrow)" />
+  <rect class="note" x="1110" y="595" width="470" height="50" />
+  <text class="step-text" x="1058" y="533" text-anchor="start"><tspan x="1058" dy="0">6. 将用户名写入 sessionAttr</tspan><tspan x="1058" dy="32">ibutes 并绑定到会话</tspan></text>
+
+  
+  <line class="msg" x1="155" y1="715" x2="515" y2="715" marker-end="url(#arrow)" />
+  <rect class="note" x="215" y="685" width="420" height="80" />
+  <text class="step-text" x="233" y="723" text-anchor="start"><tspan x="233" dy="0">7. 客户端继续发送 SUBSCRIB</tspan><tspan x="233" dy="32">E 或 SEND 帧</tspan></text>
+
+  
+  <line class="msg" x1="535" y1="765" x2="975" y2="765" marker-end="url(#arrow)" />
+  <rect class="note" x="670" y="735" width="325" height="112" />
+  <text class="step-text" x="688" y="773" text-anchor="start"><tspan x="688" dy="0">8. 拦截器复用已认证用</tspan><tspan x="688" dy="32">户身份</tspan></text>
+
+  
+  <line class="msg" x1="995" y1="795" x2="1665" y2="795" marker-end="url(#arrow)" />
+  <rect class="note" x="1120" y="765" width="525" height="80" />
+  <text class="step-text" x="1138" y="803" text-anchor="start"><tspan x="1138" dy="0">9. 消息进入 WebSocketController 并</tspan><tspan x="1138" dy="32">转发到 topic / user 队列</tspan></text>
+
+  
+  <line class="msg" x1="1665" y1="860" x2="155" y2="860" marker-end="url(#arrow)" />
+  <rect class="note" x="645" y="830" width="480" height="50" />
+  <text class="step-text" x="688" y="773" text-anchor="start"><tspan x="688" dy="0">10. 客户端收到订阅消</tspan><tspan x="688" dy="32">息、广播消息或私有确</tspan><tspan x="688" dy="32">认消息</tspan></text>
+
+  
+  <line class="life" x1="62" y1="1110" x2="1740" y2="1110" />
+  <text class="alt-text" x="210" y="1142">令牌缺失或无效</text>
+  <line class="msg" x1="985" y1="1150" x2="155" y2="1150" marker-end="url(#arrow)" />
+  <rect class="note" x="335" y="1120" width="540" height="80" />
+  <text class="step-text" x="353" y="1158" text-anchor="start"><tspan x="353" dy="0">11. 拦截器抛出未授权异常，CONNECT</tspan><tspan x="353" dy="32"> 失败并断开连接</tspan></text>
+</svg>

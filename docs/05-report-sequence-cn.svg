@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1754" height="1240" viewBox="0 0 1754 1240" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .head { fill: #ffffff; stroke: #000000; stroke-width: 2.2; }
+      .life { stroke: #555555; stroke-width: 1.8; stroke-dasharray: 8 8; }
+      .act { fill: #ffffff; stroke: #000000; stroke-width: 2; }
+      .msg { stroke: #000000; stroke-width: 2.1; fill: none; }
+      .note { fill: #ffffff; stroke: #000000; stroke-width: 1.5; }
+      .alt { fill: none; stroke: #000000; stroke-width: 2; }
+      .class-box { fill: #ffffff; stroke: #4f81bd; stroke-width: 2.2; }
+      .class-head { fill: #eef4fb; stroke: #4f81bd; stroke-width: 2.2; }
+      .line { stroke: #4f81bd; stroke-width: 2.1; fill: none; }
+      .title {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 38px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .head-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 27px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .step-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #000000;
+      }
+      .alt-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #000000;
+      }
+      .class-name {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .member {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 20px;
+        font-weight: 700;
+        fill: #000000;
+      }
+      .label {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 18px;
+        font-weight: 700;
+        fill: #4f81bd;
+      }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000000" />
+    </marker>
+    <marker id="bluearrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4f81bd" />
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1754" height="1240" />
+  <text class="title" x="877" y="44">投诉举报与申诉治理时序图</text>
+  <rect class="head" x="50" y="78" width="250" height="90" />
+  <text class="head-text" x="175" y="136" text-anchor="middle"><tspan x="175" dy="0">用户</tspan></text>
+  <line class="life" x1="175" y1="142" x2="175" y2="1170" />
+  <rect class="head" x="401" y="78" width="250" height="64" />
+  <text class="head-text" x="526" y="124" text-anchor="middle"><tspan x="526" dy="0">Report控制器</tspan></text>
+  <line class="life" x1="526" y1="142" x2="526" y2="1170" />
+  <rect class="head" x="752" y="78" width="250" height="81" />
+  <text class="head-text" x="877" y="117" text-anchor="middle"><tspan x="877" dy="0">Report服务层Imp</tspan><tspan x="877" dy="30">l</tspan></text>
+  <line class="life" x1="877" y1="142" x2="877" y2="1170" />
+  <rect class="head" x="1102" y="78" width="250" height="81" />
+  <text class="head-text" x="1227" y="117" text-anchor="middle"><tspan x="1227" dy="0">AiAssistant服务</tspan><tspan x="1227" dy="30">层Impl</tspan></text>
+  <line class="life" x1="1227" y1="142" x2="1227" y2="1170" />
+  <rect class="head" x="1453" y="78" width="250" height="81" />
+  <text class="head-text" x="1578" y="117" text-anchor="middle"><tspan x="1578" dy="0">AdminReport控</tspan><tspan x="1578" dy="30">制器</tspan></text>
+  <line class="life" x1="1578" y1="142" x2="1578" y2="1170" />
+  <rect class="act" x="516" y="180" width="20" height="330" />
+  <rect class="act" x="867" y="260" width="20" height="560" />
+  <rect class="act" x="1217" y="390" width="20" height="140" />
+  <rect class="act" x="1568" y="760" width="20" height="240" />
+  <line class="msg" x1="175" y1="220" x2="526" y2="220" marker-end="url(#arrow)" />
+  <rect class="note" x="175" y="188" width="350" height="80" />
+  <text class="step-text" x="193" y="226" text-anchor="start"><tspan x="193" dy="0">1. 提交订单投诉或二次申</tspan><tspan x="193" dy="32">诉</tspan></text>
+  <line class="msg" x1="526" y1="300" x2="877" y2="300" marker-end="url(#arrow)" />
+  <rect class="note" x="526" y="268" width="350" height="90" />
+  <text class="step-text" x="544" y="311" text-anchor="start"><tspan x="544" dy="0">2. 创建举报记录并校验关</tspan><tspan x="544" dy="32">系</tspan></text>
+  <line class="msg" x1="877" y1="390" x2="1227" y2="390" marker-end="url(#arrow)" />
+  <rect class="note" x="907" y="358" width="290" height="59" />
+  <text class="step-text" x="925" y="402" text-anchor="start"><tspan x="925" dy="0">3. 请求 AI 初步核对</tspan></text>
+  <line class="msg" x1="1227" y1="480" x2="877" y2="480" marker-end="url(#arrow)" />
+  <rect class="note" x="912" y="448" width="280" height="80" />
+  <text class="step-text" x="930" y="486" text-anchor="start"><tspan x="930" dy="0">4. 返回 AI 处理建</tspan><tspan x="930" dy="32">议</tspan></text>
+  <line class="msg" x1="877" y1="570" x2="175" y2="570" marker-end="url(#arrow)" />
+  <rect class="note" x="401" y="538" width="250" height="59" />
+  <text class="step-text" x="419" y="582" text-anchor="start"><tspan x="419" dy="0">5. 返回投诉结果</tspan></text>
+  <line class="msg" x1="175" y1="820" x2="1578" y2="820" marker-end="url(#arrow)" />
+  <rect class="note" x="716" y="788" width="320" height="80" />
+  <text class="step-text" x="734" y="826" text-anchor="start"><tspan x="734" dy="0">6. 管理员人工处理投</tspan><tspan x="734" dy="32">诉</tspan></text>
+  <line class="msg" x1="1578" y1="900" x2="877" y2="900" marker-end="url(#arrow)" />
+  <rect class="note" x="1072" y="868" width="310" height="59" />
+  <text class="step-text" x="1090" y="912" text-anchor="start"><tspan x="1090" dy="0">7. 更新终局处理状态</tspan></text>
+  <line class="msg" x1="877" y1="990" x2="175" y2="990" marker-end="url(#arrow)" />
+  <rect class="note" x="376" y="958" width="300" height="59" />
+  <text class="step-text" x="394" y="1002" text-anchor="start"><tspan x="394" dy="0">8. 前台显示处理结果</tspan></text>
+</svg>

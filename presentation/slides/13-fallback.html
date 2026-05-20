@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, initial-scale=1.0">
+  <title>AI 不可用时，系统也要能工作</title>
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <style></style>
+</head>
+<body>
+  <div class="page">
+    <div class="bg-orb bg-orb--one"></div>
+    <div class="bg-orb bg-orb--two"></div>
+    <div class="bg-grid"></div>
+    <header class="chrome">
+      <div class="chrome__left">
+        <span class="eyebrow">可用性设计</span>
+      </div>
+      <div class="chrome__right">13 / 20</div>
+    </header>
+    
+      <section class="title-block ">
+        <p class="overline">AI 技术设计</p>
+        <h1 class="title">AI 不可用时，系统也要能工作</h1>
+        <p class="subtitle">我把“未配置、超时、返回格式异常”都当成正常路径处理，而不是异常崩掉。</p>
+      </section>
+    
+    <main class="content ">
+      
+      <div class="grid grid-2">
+        <div class="stack">
+          
+    <div class="step">
+      <div class="step__num">1</div>
+      <h3>未配置</h3>
+      <p>enabled=false 或 apiKey 缺失时，返回规则建议。</p>
+    </div>
+  
+          
+    <div class="step">
+      <div class="step__num">2</div>
+      <h3>超时</h3>
+      <p>后端 20s 超时、前端 25s 超时，提示用户稍后重试。</p>
+    </div>
+  
+          
+    <div class="step">
+      <div class="step__num">3</div>
+      <h3>格式异常</h3>
+      <p>输出不符合前缀协议时，直接走 fallback。</p>
+    </div>
+  
+        </div>
+        <div class="stack">
+          
+    <div class="card">
+      <h3>推荐兜底</h3>
+      <p>返回站内候选商品的前几项，并给出基础推荐理由。</p>
+    </div>
+  
+          
+    <div class="card">
+      <h3>定价兜底</h3>
+      <p>按原价、成色系数和信誉修正做规则估价。</p>
+    </div>
+  
+          
+    <div class="card">
+      <h3>审核兜底</h3>
+      <p>商品审核和投诉首审都优先转人工，保证治理可控。</p>
+    </div>
+  
+        </div>
+      </div>
+    
+    </main>
+    <footer class="page-footer">
+      <span>校园二手交易平台 · AI 设计版</span>
+      <span>13</span>
+    </footer>
+    <aside class="speaker-notes">这页要突出工程化：可用性不是“有 AI 就行”，而是 AI 挂了系统还能继续跑。</aside>
+  </div>
+</body>
+</html>

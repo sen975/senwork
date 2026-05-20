@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="950" viewBox="0 0 1500 950" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #fff; }
+      .entity, .attr, .rel { fill: #fff; stroke: #000; stroke-width: 3.2; }
+      .line { stroke: #000; stroke-width: 2.8; fill: none; }
+      .title { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 50px; font-weight: 700; fill: #000; text-anchor: middle; }
+      .entity-text { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 42px; font-weight: 700; fill: #000; text-anchor: middle; }
+      .attr-text { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 33px; font-weight: 700; fill: #000; text-anchor: middle; }
+      .rel-text { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 36px; font-weight: 700; fill: #000; text-anchor: middle; }
+      .card { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 38px; font-weight: 700; fill: #000; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1500" height="950" />
+  <text class="title" x="750" y="55">聊天与消息 E-R 子图</text>
+
+  <rect class="entity" x="95" y="360" width="250" height="100" />
+  <text class="entity-text" x="220" y="420">用户</text>
+
+  <ellipse class="attr" cx="220" cy="265" rx="95" ry="36" />
+  <text class="attr-text" x="220" y="274">用户ID</text>
+  <line class="line" x1="220" y1="301" x2="220" y2="360" />
+
+  <ellipse class="attr" cx="100" cy="520" rx="105" ry="36" />
+  <text class="attr-text" x="100" y="529">用户名</text>
+  <line class="line" x1="170" y1="490" x2="185" y2="460" />
+
+  <ellipse class="attr" cx="350" cy="520" rx="120" ry="36" />
+  <text class="attr-text" x="350" y="529">认证状态</text>
+  <line class="line" x1="300" y1="490" x2="275" y2="460" />
+
+  <polygon class="rel" points="510,370 575,410 510,450 445,410" />
+  <text class="rel-text" x="510" y="420">参与</text>
+  <line class="line" x1="345" y1="410" x2="445" y2="410" />
+  <text class="card" x="380" y="395">n</text>
+
+  <rect class="entity" x="690" y="360" width="280" height="100" />
+  <text class="entity-text" x="830" y="420">聊天室</text>
+  <line class="line" x1="575" y1="410" x2="690" y2="410" />
+  <text class="card" x="650" y="395">n</text>
+
+  <ellipse class="attr" cx="830" cy="265" rx="115" ry="36" />
+  <text class="attr-text" x="830" y="274">聊天室ID</text>
+  <line class="line" x1="830" y1="301" x2="830" y2="360" />
+
+  <ellipse class="attr" cx="650" cy="535" rx="105" ry="36" />
+  <text class="attr-text" x="650" y="544">商品ID</text>
+  <line class="line" x1="720" y1="500" x2="755" y2="460" />
+
+  <ellipse class="attr" cx="835" cy="560" rx="105" ry="36" />
+  <text class="attr-text" x="835" y="569">求购ID</text>
+  <line class="line" x1="835" y1="524" x2="835" y2="460" />
+
+  <ellipse class="attr" cx="1015" cy="535" rx="135" ry="36" />
+  <text class="attr-text" x="1015" y="544">最后消息</text>
+  <line class="line" x1="945" y1="500" x2="910" y2="460" />
+
+  <rect class="entity" x="650" y="95" width="230" height="82" />
+  <text class="entity-text" x="765" y="146">商品</text>
+  <polygon class="rel" points="830,195 890,232 830,269 770,232" />
+  <text class="rel-text" x="830" y="242">关联</text>
+  <line class="line" x1="780" y1="177" x2="800" y2="213" />
+  <line class="line" x1="830" y1="269" x2="830" y2="360" />
+
+  <rect class="entity" x="990" y="95" width="230" height="82" />
+  <text class="entity-text" x="1105" y="146">求购</text>
+  <polygon class="rel" points="1065,195 1125,232 1065,269 1005,232" />
+  <text class="rel-text" x="1065" y="242">关联</text>
+  <line class="line" x1="1105" y1="177" x2="1090" y2="213" />
+  <line class="line" x1="1005" y1="232" x2="930" y2="360" />
+
+  <polygon class="rel" points="1120,370 1185,410 1120,450 1055,410" />
+  <text class="rel-text" x="1120" y="420">包含</text>
+  <line class="line" x1="970" y1="410" x2="1055" y2="410" />
+  <text class="card" x="1005" y="395">1</text>
+
+  <rect class="entity" x="1280" y="360" width="180" height="100" />
+  <text class="entity-text" x="1370" y="420">消息</text>
+  <line class="line" x1="1185" y1="410" x2="1280" y2="410" />
+  <text class="card" x="1245" y="395">n</text>
+
+  <ellipse class="attr" cx="1370" cy="265" rx="105" ry="36" />
+  <text class="attr-text" x="1370" y="274">消息ID</text>
+  <line class="line" x1="1370" y1="301" x2="1370" y2="360" />
+
+  <ellipse class="attr" cx="1215" cy="555" rx="100" ry="36" />
+  <text class="attr-text" x="1215" y="564">内容</text>
+  <line class="line" x1="1285" y1="520" x2="1320" y2="460" />
+
+  <ellipse class="attr" cx="1370" cy="610" rx="100" ry="36" />
+  <text class="attr-text" x="1370" y="619">类型</text>
+  <line class="line" x1="1370" y1="574" x2="1370" y2="460" />
+
+  <ellipse class="attr" cx="1525" cy="555" rx="110" ry="36" />
+  <text class="attr-text" x="1525" y="564">已读状态</text>
+  <line class="line" x1="1450" y1="520" x2="1420" y2="460" />
+
+  <polygon class="rel" points="510,685 575,725 510,765 445,725" />
+  <text class="rel-text" x="510" y="735">发送</text>
+  <line class="line" x1="220" y1="460" x2="445" y2="725" />
+  <line class="line" x1="575" y1="725" x2="1370" y2="460" />
+  <text class="card" x="325" y="620">1</text>
+  <text class="card" x="1270" y="525">n</text>
+</svg>

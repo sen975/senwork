@@ -1,0 +1,6 @@
+[2026-04-16 15:41:27] scene=verification_review success=false message=I/O error on POST request for "https://ark.cn-beijing.volces.com/api/v3/chat/completions": timeout meta={"scene":"verification_review","keyword":"admin","extra":3}
+[2026-04-16 16:14:09] scene=product_search success=false message=I/O error on POST request for "https://ark.cn-beijing.volces.com/api/v3/chat/completions": timeout meta={"scene":"product_search","keyword":"laptop","extra":0}
+[2026-04-16 16:17:56] scene=product_pricing success=false message=I/O error on POST request for "https://ark.cn-beijing.volces.com/api/v3/chat/completions": timeout meta={"scene":"product_pricing","keyword":"laptop","extra":0}
+[2026-04-16 23:26:35] scene=product_pricing success=false message=I/O error on POST request for "https://ark.cn-beijing.volces.com/api/v3/chat/completions": timeout meta={"scene":"product_pricing","keyword":"幼儿图书","extra":0}
+[2026-04-16 23:27:43] scene=product_pricing success=false message=I/O error on POST request for "https://ark.cn-beijing.volces.com/api/v3/chat/completions": timeout meta={"scene":"product_pricing","keyword":"幼儿图书","extra":0}
+[2026-04-16 23:53:40] scene=product_pricing success=false message=I/O error on POST request for "https://ark.cn-beijing.volces.com/api/v3/chat/completions": timeout meta={"scene":"product_pricing","keyword":"幼儿图书","extra":0}

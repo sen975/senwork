@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .frame { fill: #ffffff; stroke: #000000; stroke-width: 2.4; }
+      .box { fill: #ffffff; stroke: #000000; stroke-width: 2.2; }
+      .line { stroke: #000000; stroke-width: 2.2; fill: none; }
+      .title {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 30px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .subtitle {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 20px;
+        font-weight: 600;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .module {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .note {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 22px;
+        font-weight: 600;
+        fill: #000000;
+        text-anchor: middle;
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1200" height="920" />
+
+  <rect class="box" x="360" y="30" width="480" height="90" rx="6" ry="6" />
+  <text class="title" x="600" y="68">校园二手交易平台</text>
+  <text class="subtitle" x="600" y="98">功能导向分析框架（精简版）</text>
+
+  <line class="line" x1="600" y1="120" x2="600" y2="170" />
+
+  <rect class="frame" x="70" y="170" width="1060" height="580" rx="6" ry="6" />
+  <text class="title" x="600" y="212">核心功能模块</text>
+
+  <rect class="box" x="120" y="270" width="210" height="110" rx="5" ry="5" />
+  <text class="module" x="225" y="334">用户管理模块</text>
+
+  <rect class="box" x="370" y="270" width="210" height="110" rx="5" ry="5" />
+  <text class="module" x="475" y="334">商品展示模块</text>
+
+  <rect class="box" x="620" y="270" width="210" height="110" rx="5" ry="5" />
+  <text class="module" x="725" y="334">采购需求模块</text>
+
+  <rect class="box" x="870" y="270" width="210" height="110" rx="5" ry="5" />
+  <text class="module" x="975" y="334">在线交流模块</text>
+
+  <rect class="box" x="120" y="470" width="210" height="110" rx="5" ry="5" />
+  <text class="module" x="225" y="534">订单管理模块</text>
+
+  <rect class="box" x="370" y="470" width="210" height="110" rx="5" ry="5" />
+  <text class="module" x="475" y="534">客户服务模块</text>
+
+  <rect class="box" x="620" y="470" width="210" height="110" rx="5" ry="5" />
+  <text class="module" x="725" y="534">后台运维模块</text>
+
+  <rect class="box" x="870" y="470" width="210" height="110" rx="5" ry="5" />
+  <text class="module" x="975" y="534">智能辅助模块</text>
+
+  <rect class="box" x="230" y="650" width="740" height="60" rx="5" ry="5" />
+  <text class="note" x="600" y="689">各模块相互联系，共同支撑系统整体运行</text>
+</svg>

@@ -1,0 +1,86 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.campustrade:campus-trade >--------------------
+[INFO] Building campus-trade 1.0.0
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot-maven-plugin:3.2.0:run (default-cli) > test-compile @ campus-trade >>>
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:resources (default-resources) @ campus-trade ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.11.0:compile (default-compile) @ campus-trade ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] --- maven-resources-plugin:3.3.1:testResources (default-testResources) @ campus-trade ---
+[INFO] skip non existing resourceDirectory D:\homework\campus-trade-backend\src\test\resources
+[INFO] 
+[INFO] --- maven-compiler-plugin:3.11.0:testCompile (default-testCompile) @ campus-trade ---
+[INFO] Nothing to compile - all classes are up to date
+[INFO] 
+[INFO] <<< spring-boot-maven-plugin:3.2.0:run (default-cli) < test-compile @ campus-trade <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot-maven-plugin:3.2.0:run (default-cli) @ campus-trade ---
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.0)
+
+2026-04-15T15:01:38.657+08:00  INFO 24680 --- [campus-trade] [           main] com.campustrade.CampusTradeApplication   : Starting CampusTradeApplication using Java 17.0.15 with PID 24680 (D:\homework\campus-trade-backend\target\classes started by hhs in D:\homework\campus-trade-backend)
+2026-04-15T15:01:38.658+08:00 DEBUG 24680 --- [campus-trade] [           main] com.campustrade.CampusTradeApplication   : Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-04-15T15:01:38.659+08:00  INFO 24680 --- [campus-trade] [           main] com.campustrade.CampusTradeApplication   : No active profile set, falling back to 1 default profile: "default"
+2026-04-15T15:01:39.238+08:00  INFO 24680 --- [campus-trade] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-15T15:01:39.239+08:00  INFO 24680 --- [campus-trade] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Elasticsearch repositories in DEFAULT mode.
+2026-04-15T15:01:39.257+08:00  INFO 24680 --- [campus-trade] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 15 ms. Found 0 Elasticsearch repository interfaces.
+2026-04-15T15:01:39.261+08:00  INFO 24680 --- [campus-trade] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-15T15:01:39.262+08:00  INFO 24680 --- [campus-trade] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Reactive Elasticsearch repositories in DEFAULT mode.
+2026-04-15T15:01:39.265+08:00  INFO 24680 --- [campus-trade] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 2 ms. Found 0 Reactive Elasticsearch repository interfaces.
+2026-04-15T15:01:39.272+08:00  INFO 24680 --- [campus-trade] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-04-15T15:01:39.273+08:00  INFO 24680 --- [campus-trade] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-04-15T15:01:39.281+08:00  INFO 24680 --- [campus-trade] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 4 ms. Found 0 Redis repository interfaces.
+2026-04-15T15:01:39.750+08:00  INFO 24680 --- [campus-trade] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8081 (http)
+2026-04-15T15:01:39.758+08:00  INFO 24680 --- [campus-trade] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-04-15T15:01:39.758+08:00  INFO 24680 --- [campus-trade] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.16]
+2026-04-15T15:01:39.817+08:00  INFO 24680 --- [campus-trade] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-04-15T15:01:39.817+08:00  INFO 24680 --- [campus-trade] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1129 ms
+Logging initialized using 'class org.apache.ibatis.logging.stdout.StdOutImpl' adapter.
+Initialization Sequence datacenterId:22 workerId:12
+ _ _   |_  _ _|_. ___ _ |    _ 
+| | |\/|_)(_| | |_\  |_)||_|_\ 
+     /               |         
+                        3.5.5 
+2026-04-15T15:01:39.961+08:00  INFO 24680 --- [campus-trade] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-04-15T15:01:40.073+08:00  INFO 24680 --- [campus-trade] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@600bbf9e
+2026-04-15T15:01:40.074+08:00  INFO 24680 --- [campus-trade] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-04-15T15:01:40.231+08:00 DEBUG 24680 --- [campus-trade] [           main] c.c.security.JwtAuthenticationFilter     : Filter 'jwtAuthenticationFilter' configured for use
+2026-04-15T15:01:41.019+08:00  INFO 24680 --- [campus-trade] [           main] o.s.s.web.DefaultSecurityFilterChain     : Will secure any request with [org.springframework.security.web.session.DisableEncodeUrlFilter@1734b1a, org.springframework.security.web.context.request.async.WebAsyncManagerIntegrationFilter@17e6d07b, org.springframework.security.web.context.SecurityContextHolderFilter@2e40ea48, org.springframework.security.web.header.HeaderWriterFilter@61ca5134, org.springframework.web.filter.CorsFilter@318511f0, org.springframework.security.web.authentication.logout.LogoutFilter@4ac0d49, com.campustrade.security.JwtAuthenticationFilter@15186ce0, org.springframework.security.web.savedrequest.RequestCacheAwareFilter@291028d7, org.springframework.security.web.servletapi.SecurityContextHolderAwareRequestFilter@2b4954a4, org.springframework.security.web.authentication.AnonymousAuthenticationFilter@53564a4c, org.springframework.security.web.session.SessionManagementFilter@284b487f, org.springframework.security.web.access.ExceptionTranslationFilter@34e9de8d, org.springframework.security.web.access.intercept.AuthorizationFilter@1f013047]
+2026-04-15T15:01:41.451+08:00  INFO 24680 --- [campus-trade] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8081 (http) with context path ''
+2026-04-15T15:01:41.452+08:00  INFO 24680 --- [campus-trade] [           main] o.s.m.s.b.SimpleBrokerMessageHandler     : Starting...
+2026-04-15T15:01:41.452+08:00  INFO 24680 --- [campus-trade] [           main] o.s.m.s.b.SimpleBrokerMessageHandler     : BrokerAvailabilityEvent[available=true, SimpleBrokerMessageHandler [org.springframework.messaging.simp.broker.DefaultSubscriptionRegistry@1c7fd2e0]]
+2026-04-15T15:01:41.453+08:00  INFO 24680 --- [campus-trade] [           main] o.s.m.s.b.SimpleBrokerMessageHandler     : Started.
+2026-04-15T15:01:41.458+08:00  INFO 24680 --- [campus-trade] [           main] com.campustrade.CampusTradeApplication   : Started CampusTradeApplication in 3.056 seconds (process running for 3.285)
+2026-04-15T15:02:41.457+08:00  INFO 24680 --- [campus-trade] [MessageBroker-1] o.s.w.s.c.WebSocketMessageBrokerStats    : WebSocketSession[0 current WS(0)-HttpStream(0)-HttpPoll(0), 0 total, 0 closed abnormally (0 connect failure, 0 send limit, 0 transport error)], stompSubProtocol[processed CONNECT(0)-CONNECTED(0)-DISCONNECT(0)], stompBrokerRelay[null], inboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], outboundChannel[pool size = 0, active threads = 0, queued tasks = 0, completed tasks = 0], sockJsScheduler[pool size = 1, active threads = 1, queued tasks = 0, completed tasks = 0]
+2026-04-15T15:06:59.270+08:00  INFO 24680 --- [campus-trade] [nio-8081-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-04-15T15:06:59.271+08:00  INFO 24680 --- [campus-trade] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-04-15T15:06:59.272+08:00  INFO 24680 --- [campus-trade] [nio-8081-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-04-15T15:06:59.280+08:00  WARN 24680 --- [campus-trade] [nio-8081-exec-1] o.s.w.s.h.HandlerMappingIntrospector     : Cache miss for REQUEST dispatch to '/' (previous null). Performing MatchableHandlerMapping lookup. This is logged once only at WARN level, and every time at TRACE.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  12:14 min
+[INFO] Finished at: 2026-04-15T15:13:50+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.2.0:run (default-cli) on project campus-trade: Process terminated with exit code: 1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1754" height="1240" viewBox="0 0 1754 1240" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .head { fill: #ffffff; stroke: #000000; stroke-width: 2.2; }
+      .life { stroke: #555555; stroke-width: 1.8; stroke-dasharray: 8 8; }
+      .act { fill: #ffffff; stroke: #000000; stroke-width: 2; }
+      .msg { stroke: #000000; stroke-width: 2.1; fill: none; }
+      .note { fill: #ffffff; stroke: #000000; stroke-width: 1.4; }
+      .alt { fill: none; stroke: #000000; stroke-width: 1.8; }
+      .title {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 32px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .head-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 22px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .step-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 22px;
+        font-weight: 600;
+        fill: #000000;
+      }
+      .alt-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 22px;
+        font-weight: 700;
+        fill: #000000;
+      }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000000" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1754" height="1240" />
+  <text class="title" x="877" y="44">Unified Result and Exception Handling Sequence Diagram</text>
+
+  
+  <rect class="head" x="45" y="78" width="170" height="60" />
+  <text class="head-text" x="130" y="114">Front End</text>
+
+  <rect class="head" x="355" y="78" width="250" height="60" />
+  <text class="head-text" x="480" y="114">Controller</text>
+
+  <rect class="head" x="735" y="78" width="240" height="60" />
+  <text class="head-text" x="855" y="114">Service</text>
+
+  <rect class="head" x="1070" y="78" width="440" height="60" />
+  <text class="head-text" x="1290" y="102">GlobalExceptionHandler</text>
+  <text class="head-text" x="1290" y="126">/ BusinessException</text>
+
+  <rect class="head" x="1565" y="78" width="150" height="60" />
+  <text class="head-text" x="1640" y="114">Result&lt;T&gt;</text>
+
+  
+  <line class="life" x1="130" y1="138" x2="130" y2="1180" />
+  <line class="life" x1="480" y1="138" x2="480" y2="1180" />
+  <line class="life" x1="855" y1="138" x2="855" y2="1180" />
+  <line class="life" x1="1290" y1="138" x2="1290" y2="1180" />
+  <line class="life" x1="1640" y1="138" x2="1640" y2="1180" />
+
+  
+  <rect class="act" x="470" y="175" width="20" height="780" />
+  <rect class="act" x="845" y="250" width="20" height="420" />
+  <rect class="act" x="1280" y="720" width="20" height="210" />
+  <rect class="act" x="1630" y="360" width="20" height="120" />
+  <rect class="act" x="1630" y="850" width="20" height="80" />
+
+  
+  <line class="msg" x1="130" y1="205" x2="470" y2="205" marker-end="url(#arrow)" />
+  <rect class="note" x="205" y="175" width="340" height="80" />
+  <text class="step-text" x="223" y="213" text-anchor="start"><tspan x="223" dy="0">1. Front end sends H</tspan><tspan x="223" dy="32">TTP request</tspan></text>
+
+  
+  <line class="msg" x1="490" y1="275" x2="845" y2="275" marker-end="url(#arrow)" />
+  <rect class="note" x="570" y="245" width="330" height="80" />
+  <text class="step-text" x="588" y="283" text-anchor="start"><tspan x="588" dy="0">2. Controller calls ser</tspan><tspan x="588" dy="32">vice method</tspan></text>
+
+  
+  <rect class="alt" x="55" y="330" width="1640" height="785" />
+  <rect class="note" x="72" y="342" width="78" height="34" />
+  <text class="alt-text" x="92" y="366">Alt</text>
+  <text class="alt-text" x="175" y="366">Business succeeds</text>
+
+  
+  <line class="msg" x1="865" y1="385" x2="1630" y2="385" marker-end="url(#arrow)" />
+  <rect class="note" x="980" y="355" width="430" height="48" />
+  <text class="step-text" x="918" y="463" text-anchor="start"><tspan x="918" dy="0">3. Build unified Result.</tspan><tspan x="918" dy="32">success(data)</tspan></text>
+
+  <line class="msg" x1="1630" y1="455" x2="490" y2="455" marker-end="url(#arrow)" />
+  <rect class="note" x="900" y="425" width="360" height="80" />
+  <text class="step-text" x="918" y="463" text-anchor="start"><tspan x="918" dy="0">4. Return Result&lt;T&gt; to</tspan><tspan x="918" dy="32"> controller</tspan></text>
+
+  <line class="msg" x1="470" y1="525" x2="130" y2="525" marker-end="url(#arrow)" />
+  <rect class="note" x="170" y="495" width="360" height="80" />
+  <text class="step-text" x="188" y="533" text-anchor="start"><tspan x="188" dy="0">5. Respond with code, </tspan><tspan x="188" dy="32">message and data</tspan></text>
+
+  
+  <line class="life" x1="60" y1="585" x2="1695" y2="585" />
+  <text class="alt-text" x="170" y="616">BusinessException / validation exception</text>
+
+  
+  <line class="msg" x1="865" y1="655" x2="1280" y2="655" marker-end="url(#arrow)" />
+  <rect class="note" x="950" y="625" width="400" height="80" />
+  <text class="step-text" x="968" y="663" text-anchor="start"><tspan x="968" dy="0">6. Service or controller thr</tspan><tspan x="968" dy="32">ows exception</tspan></text>
+
+  <path class="msg" d="M1300 735 H1450 V790 H1300" marker-end="url(#arrow)" />
+  <rect class="note" x="1458" y="740" width="220" height="80" />
+  <text class="step-text" x="1476" y="778" text-anchor="start"><tspan x="1476" dy="0">7. Match exc</tspan><tspan x="1476" dy="32">eption type</tspan></text>
+
+  <line class="msg" x1="1300" y1="875" x2="1630" y2="875" marker-end="url(#arrow)" />
+  <rect class="note" x="1320" y="845" width="330" height="80" />
+  <text class="step-text" x="1338" y="883" text-anchor="start"><tspan x="1338" dy="0">8. Build Result.error(</tspan><tspan x="1338" dy="32">code, message)</tspan></text>
+
+  <line class="msg" x1="1630" y1="930" x2="130" y2="930" marker-end="url(#arrow)" />
+  <rect class="note" x="605" y="900" width="520" height="48" />
+  <text class="step-text" x="188" y="1018" text-anchor="start"><tspan x="188" dy="0">9. Return unified error response </tspan><tspan x="188" dy="32">to front end</tspan></text>
+
+  <line class="msg" x1="130" y1="1010" x2="130" y2="1010" />
+  <rect class="note" x="170" y="980" width="500" height="80" />
+  <text class="step-text" x="188" y="1018" text-anchor="start"><tspan x="188" dy="0">10. Front end parses the respons</tspan><tspan x="188" dy="32">e consistently</tspan></text>
+</svg>

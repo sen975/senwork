@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, initial-scale=1.0">
+  <title>我把 AI 做成了统一服务层</title>
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <style></style>
+</head>
+<body>
+  <div class="page">
+    <div class="bg-orb bg-orb--one"></div>
+    <div class="bg-orb bg-orb--two"></div>
+    <div class="bg-grid"></div>
+    <header class="chrome">
+      <div class="chrome__left">
+        <span class="eyebrow">统一 AI 服务封装</span>
+      </div>
+      <div class="chrome__right">05 / 20</div>
+    </header>
+    
+      <section class="title-block ">
+        <p class="overline">AI 技术设计</p>
+        <h1 class="title">我把 AI 做成了统一服务层</h1>
+        <p class="subtitle">控制器只管接收请求，真正的模型调用、解析、日志和兜底都收敛到一个服务实现里。</p>
+      </section>
+    
+    <main class="content content-wide">
+      
+      <div class="split">
+        <div class="img-panel">
+          <div class="img-panel__caption">AI Class Diagram</div>
+          <img src="../../docs/campus-trade-ai-class-a4-xl.png" alt="ai class diagram">
+        </div>
+        <div class="stack">
+          
+    <div class="card">
+      <h3>AiProperties</h3>
+      <p>enabled / apiUrl / apiKey / apiKeyPath / model / timeoutMs / maxTokens / logDir</p>
+    </div>
+  
+          
+    <div class="card">
+      <h3>AiCustomerServiceController</h3>
+      <p>对外只暴露定价和推荐两个入口，前端直接调用。</p>
+    </div>
+  
+          
+    <div class="card">
+      <h3>AiAssistantServiceImpl</h3>
+      <p>统一负责 prompt 组装、模型请求、解析、fallback、日志。</p>
+    </div>
+  
+          
+    <div class="card">
+      <h3>DTO 设计</h3>
+      <p>用结构化返回承载 summary / reason / decision / products，便于程序解析。</p>
+    </div>
+  
+        </div>
+      </div>
+    
+    </main>
+    <footer class="page-footer">
+      <span>校园二手交易平台 · AI 设计版</span>
+      <span>05</span>
+    </footer>
+    <aside class="speaker-notes">重点讲清楚：AI 不是写在 Controller 里的，而是被抽成可配置、可测试的服务层。</aside>
+  </div>
+</body>
+</html>

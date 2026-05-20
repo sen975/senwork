@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, initial-scale=1.0">
+  <title>最难的不是调接口，而是稳住整个链路</title>
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <style></style>
+</head>
+<body>
+  <div class="page">
+    <div class="bg-orb bg-orb--one"></div>
+    <div class="bg-orb bg-orb--two"></div>
+    <div class="bg-grid"></div>
+    <header class="chrome">
+      <div class="chrome__left">
+        <span class="eyebrow">真实难点</span>
+      </div>
+      <div class="chrome__right">18 / 20</div>
+    </header>
+    
+      <section class="title-block ">
+        <p class="overline">AI 技术设计</p>
+        <h1 class="title">最难的不是调接口，而是稳住整个链路</h1>
+        <p class="subtitle">我遇到的核心问题，是模型输出不稳定、业务边界不清晰、以及服务不可用时怎么办。</p>
+      </section>
+    
+    <main class="content ">
+      
+      <div class="grid grid-3">
+        
+    <div class="card">
+      <h3>输出不稳定</h3>
+      <p>用固定前缀协议、DTO 解析和单元测试来兜住。</p>
+    </div>
+  
+        
+    <div class="card">
+      <h3>边界不清晰</h3>
+      <p>把“只能用站内候选”写进系统，而不是只写在提示词里。</p>
+    </div>
+  
+        
+    <div class="card">
+      <h3>服务不可用</h3>
+      <p>超时、未配置、格式异常都走 fallback，不让主链路崩掉。</p>
+    </div>
+  
+      </div>
+      <div class="callout">AI 工程化的本质，是把“不确定性”变成“可控分支”。</div>
+    
+    </main>
+    <footer class="page-footer">
+      <span>校园二手交易平台 · AI 设计版</span>
+      <span>18</span>
+    </footer>
+    <aside class="speaker-notes">讲难点时不要发散，围绕“稳定性、边界、可用性”三个词说就够。</aside>
+  </div>
+</body>
+</html>

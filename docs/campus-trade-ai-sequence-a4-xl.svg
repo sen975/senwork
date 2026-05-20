@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1754" height="1240" viewBox="0 0 1754 1240" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .head { fill: #ffffff; stroke: #000000; stroke-width: 2.4; }
+      .life { stroke: #555555; stroke-width: 1.9; stroke-dasharray: 8 8; }
+      .act { fill: #ffffff; stroke: #000000; stroke-width: 2.1; }
+      .msg { stroke: #000000; stroke-width: 2.2; fill: none; }
+      .note { fill: #ffffff; stroke: #000000; stroke-width: 1.5; }
+      .alt { fill: none; stroke: #000000; stroke-width: 2; }
+      .title {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 38px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .head-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .step-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 27px;
+        font-weight: 700;
+        fill: #000000;
+      }
+      .alt-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 27px;
+        font-weight: 700;
+        fill: #000000;
+      }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000000" />
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1754" height="1240" />
+
+  <rect class="head" x="35" y="80" width="180" height="64" />
+  <text class="head-text" x="125" y="118">Front End</text>
+
+  <rect class="head" x="285" y="80" width="380" height="64" />
+  <text class="head-text" x="475" y="106">AiCustomerServiceController</text>
+  <text class="head-text" x="475" y="132">/ CurrentUserResolver</text>
+
+  <rect class="head" x="755" y="80" width="240" height="64" />
+  <text class="head-text" x="875" y="118">ProductService</text>
+
+  <rect class="head" x="1085" y="80" width="290" height="64" />
+  <text class="head-text" x="1230" y="106">AiAssistantService</text>
+  <text class="head-text" x="1230" y="132">/ AiAssistantServiceImpl</text>
+
+  <rect class="head" x="1480" y="80" width="230" height="64" />
+  <text class="head-text" x="1595" y="106">AiProperties</text>
+  <text class="head-text" x="1595" y="132">/ AI API</text>
+
+  <line class="life" x1="125" y1="144" x2="125" y2="1180" />
+  <line class="life" x1="475" y1="144" x2="475" y2="1180" />
+  <line class="life" x1="875" y1="144" x2="875" y2="1180" />
+  <line class="life" x1="1230" y1="144" x2="1230" y2="1180" />
+  <line class="life" x1="1595" y1="144" x2="1595" y2="1180" />
+
+  <rect class="act" x="465" y="185" width="20" height="840" />
+  <rect class="act" x="865" y="350" width="20" height="350" />
+  <rect class="act" x="1220" y="510" width="20" height="360" />
+  <rect class="act" x="1585" y="600" width="20" height="160" />
+
+  <line class="msg" x1="125" y1="220" x2="465" y2="220" marker-end="url(#arrow)" />
+  <rect class="note" x="185" y="188" width="430" height="52" />
+  <text class="step-text" x="90" y="410" text-anchor="start"><tspan x="90" dy="0">1. </tspan><tspan x="90" dy="32">用</tspan><tspan x="90" dy="32">户</tspan><tspan x="90" dy="32">提</tspan><tspan x="90" dy="32">交 </tspan><tspan x="90" dy="32">AI </tspan><tspan x="90" dy="32">推</tspan><tspan x="90" dy="32">荐</tspan><tspan x="90" dy="32">或</tspan><tspan x="90" dy="32">定</tspan><tspan x="90" dy="32">价</tspan><tspan x="90" dy="32">请</tspan><tspan x="90" dy="32">求</tspan></text>
+
+  <path class="msg" d="M485 295 H585 V350 H485" marker-end="url(#arrow)" />
+  <rect class="note" x="595" y="298" width="335" height="80" />
+  <text class="step-text" x="613" y="336" text-anchor="start"><tspan x="613" dy="0">2. 解析当前用户身份信</tspan><tspan x="613" dy="32">息</tspan></text>
+
+  <rect class="alt" x="55" y="360" width="1640" height="740" />
+  <rect class="note" x="72" y="372" width="82" height="432" />
+  <text class="alt-text" x="92" y="399">Alt</text>
+  <text class="alt-text" x="175" y="399">商品推荐流程</text>
+
+  <line class="msg" x1="485" y1="430" x2="865" y2="430" marker-end="url(#arrow)" />
+  <rect class="note" x="555" y="398" width="380" height="80" />
+  <text class="step-text" x="573" y="436" text-anchor="start"><tspan x="573" dy="0">3. 从 ProductService 检索</tspan><tspan x="573" dy="32">候选商品</tspan></text>
+
+  <line class="msg" x1="885" y1="500" x2="1220" y2="500" marker-end="url(#arrow)" />
+  <rect class="note" x="930" y="468" width="400" height="80" />
+  <text class="step-text" x="948" y="506" text-anchor="start"><tspan x="948" dy="0">4. 传入请求与候选商品调用</tspan><tspan x="948" dy="32">推荐逻辑</tspan></text>
+
+  <line class="msg" x1="1240" y1="620" x2="1585" y2="620" marker-end="url(#arrow)" />
+  <rect class="note" x="1290" y="588" width="370" height="80" />
+  <text class="step-text" x="1308" y="626" text-anchor="start"><tspan x="1308" dy="0">5. 读取 AI 配置并调用模型</tspan><tspan x="1308" dy="32">接口</tspan></text>
+
+  <line class="msg" x1="1585" y1="700" x2="1240" y2="700" marker-end="url(#arrow)" />
+  <rect class="note" x="1315" y="668" width="310" height="52" />
+  <text class="step-text" x="1333" y="708" text-anchor="start"><tspan x="1333" dy="0">6. 返回推荐结果文本</tspan></text>
+
+  <line class="msg" x1="1220" y1="780" x2="485" y2="780" marker-end="url(#arrow)" />
+  <rect class="note" x="760" y="748" width="330" height="80" />
+  <text class="step-text" x="778" y="786" text-anchor="start"><tspan x="778" dy="0">7. 封装 Result&lt;AiCha</tspan><tspan x="778" dy="32">tResponseDTO&gt;</tspan></text>
+
+  <line class="msg" x1="465" y1="845" x2="125" y2="845" marker-end="url(#arrow)" />
+  <rect class="note" x="180" y="813" width="330" height="80" />
+  <text class="step-text" x="198" y="851" text-anchor="start"><tspan x="198" dy="0">8. 前端展示推荐商品结</tspan><tspan x="198" dy="32">果</tspan></text>
+
+  <line class="life" x1="60" y1="900" x2="1695" y2="900" />
+  <text class="alt-text" x="175" y="932">商品定价流程</text>
+
+  <line class="msg" x1="485" y1="965" x2="865" y2="965" marker-end="url(#arrow)" />
+  <rect class="note" x="550" y="933" width="390" height="80" />
+  <text class="step-text" x="568" y="973" text-anchor="start"><tspan x="568" dy="0">9. 再次查询站内参考商品</tspan></text>
+
+  <line class="msg" x1="885" y1="1030" x2="1220" y2="1030" marker-end="url(#arrow)" />
+  <rect class="note" x="940" y="998" width="405" height="52" />
+  <text class="step-text" x="748" y="1091" text-anchor="start"><tspan x="748" dy="0">10. 调用 buildPricingSug</tspan><tspan x="748" dy="32">gestion(...) 方法</tspan></text>
+
+  <line class="msg" x1="1220" y1="1085" x2="485" y2="1085" marker-end="url(#arrow)" />
+  <rect class="note" x="730" y="1053" width="390" height="80" />
+  <text class="step-text" x="568" y="971" text-anchor="start"><tspan x="568" dy="0">11. 返回 Result&lt;AiSugge</tspan><tspan x="568" dy="32">stionResponse&gt;</tspan></text>
+</svg>

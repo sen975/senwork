@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1420" viewBox="0 0 1080 1420" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #fff; }
+      .layer { fill: #fff; stroke: #000; stroke-width: 2.4; }
+      .box { fill: #fff; stroke: #000; stroke-width: 2.2; }
+      .arrow { fill: #fff; stroke: #000; stroke-width: 2; }
+      .title {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 28px;
+        font-weight: 700;
+        fill: #000;
+        text-anchor: middle;
+      }
+      .box-text {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 24px;
+        font-weight: 600;
+        fill: #000;
+        text-anchor: middle;
+      }
+      .mini-text {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 21px;
+        font-weight: 600;
+        fill: #000;
+        text-anchor: middle;
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1080" height="1420" />
+
+  <rect class="layer" x="20" y="20" width="1040" height="180" rx="6" ry="6" />
+  <text class="title" x="540" y="58">展示层</text>
+
+  <rect class="box" x="70" y="90" width="260" height="78" rx="5" ry="5" />
+  <text class="box-text" x="200" y="136">用户前台</text>
+
+  <rect class="box" x="410" y="90" width="260" height="78" rx="5" ry="5" />
+  <text class="box-text" x="540" y="136">管理后台</text>
+
+  <rect class="box" x="750" y="90" width="260" height="78" rx="5" ry="5" />
+  <text class="box-text" x="880" y="123">AI 客服 /</text>
+  <text class="box-text" x="880" y="151">API 文档</text>
+
+  <polygon class="arrow" points="517,200 563,200 563,238 580,238 540,276 500,238 517,238" />
+
+  <rect class="layer" x="20" y="290" width="1040" height="190" rx="6" ry="6" />
+  <text class="title" x="540" y="328">应用层</text>
+
+  <rect class="box" x="95" y="360" width="250" height="82" rx="5" ry="5" />
+  <text class="mini-text" x="220" y="393">Spring Boot</text>
+  <text class="mini-text" x="220" y="421">单体应用</text>
+
+  <rect class="box" x="415" y="360" width="250" height="82" rx="5" ry="5" />
+  <text class="mini-text" x="540" y="393">JWT 鉴权</text>
+  <text class="mini-text" x="540" y="421">Spring Security</text>
+
+  <rect class="box" x="735" y="360" width="250" height="82" rx="5" ry="5" />
+  <text class="mini-text" x="860" y="393">REST / WebSocket</text>
+  <text class="mini-text" x="860" y="421">接口接入</text>
+
+  <polygon class="arrow" points="517,480 563,480 563,518 580,518 540,556 500,518 517,518" />
+
+  <rect class="layer" x="20" y="570" width="1040" height="330" rx="6" ry="6" />
+  <text class="title" x="540" y="608">业务层</text>
+
+  <rect class="box" x="95" y="660" width="190" height="130" rx="5" ry="5" />
+  <text class="box-text" x="190" y="716">用户 / 商品</text>
+  <text class="box-text" x="190" y="750">/ 求购</text>
+
+  <rect class="box" x="345" y="660" width="190" height="130" rx="5" ry="5" />
+  <text class="box-text" x="440" y="716">聊天 /</text>
+  <text class="box-text" x="440" y="750">订单</text>
+
+  <rect class="box" x="595" y="660" width="190" height="130" rx="5" ry="5" />
+  <text class="box-text" x="690" y="716">举报 /</text>
+  <text class="box-text" x="690" y="750">审核</text>
+
+  <rect class="box" x="845" y="660" width="140" height="130" rx="5" ry="5" />
+  <text class="box-text" x="915" y="716">AI</text>
+  <text class="box-text" x="915" y="750">辅助</text>
+
+  <polygon class="arrow" points="517,900 563,900 563,938 580,938 540,976 500,938 517,938" />
+
+  <rect class="layer" x="20" y="990" width="1040" height="170" rx="6" ry="6" />
+  <text class="title" x="540" y="1028">数据层</text>
+
+  <rect class="box" x="95" y="1060" width="250" height="72" rx="5" ry="5" />
+  <text class="box-text" x="220" y="1105">MySQL</text>
+
+  <rect class="box" x="415" y="1060" width="250" height="72" rx="5" ry="5" />
+  <text class="box-text" x="540" y="1105">Redis</text>
+
+  <rect class="box" x="735" y="1060" width="250" height="72" rx="5" ry="5" />
+  <text class="box-text" x="860" y="1093">MinIO /</text>
+  <text class="box-text" x="860" y="1121">Elasticsearch</text>
+
+  <polygon class="arrow" points="517,1160 563,1160 563,1198 580,1198 540,1236 500,1198 517,1198" />
+
+  <rect class="layer" x="20" y="1250" width="1040" height="150" rx="6" ry="6" />
+  <text class="title" x="540" y="1288">本地运行环境</text>
+
+  <rect class="box" x="95" y="1310" width="250" height="60" rx="5" ry="5" />
+  <text class="mini-text" x="220" y="1348">Windows / localhost</text>
+
+  <rect class="box" x="415" y="1310" width="250" height="60" rx="5" ry="5" />
+  <text class="mini-text" x="540" y="1348">JDK 17 + Maven</text>
+
+  <rect class="box" x="735" y="1310" width="250" height="60" rx="5" ry="5" />
+  <text class="mini-text" x="860" y="1348">Node.js + Vite</text>
+</svg>

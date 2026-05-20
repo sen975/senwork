@@ -1,0 +1,240 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2460" height="3804" viewBox="0 0 2460 3804" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #fff; }
+      .layer { fill: #fff; stroke: #000; stroke-width: 6; }
+      .panel { fill: none; stroke: #000; stroke-width: 6; }
+      .box { fill: #fff; stroke: #000; stroke-width: 6; }
+      .label { fill: #fff; stroke: #000; stroke-width: 5.4; }
+      .arrow { fill: #fff; stroke: #000; stroke-width: 5.4; }
+      .title {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 80.4px;
+        fill: #000;
+        font-weight: 700;
+        text-anchor: middle;
+      }
+      .panel-title {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 63.65px;
+        fill: #000;
+        font-weight: 700;
+        text-anchor: middle;
+      }
+      .box-text {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 63.65px;
+        fill: #000;
+        font-weight: 600;
+        text-anchor: middle;
+      }
+      .mini-text {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 56.95px;
+        fill: #000;
+        font-weight: 600;
+        text-anchor: middle;
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="2460" height="3804" />
+
+  <rect class="layer" x="3" y="3" width="2454" height="444" rx="15" ry="15" />
+  <text class="title" x="1230" y="105">展示层</text>
+
+  <rect class="box" x="72" y="150" width="462" height="243" rx="15" ry="15" />
+  <text class="box-text">
+    <tspan x="303" y="252">用户交易前台</tspan>
+    <tspan x="303" y="330">Vue 3</tspan>
+  </text>
+
+  <rect class="box" x="660" y="150" width="462" height="243" rx="15" ry="15" />
+  <text class="box-text">
+    <tspan x="891" y="252">管理审核后台</tspan>
+    <tspan x="891" y="330">Vue 3</tspan>
+  </text>
+
+  <rect class="box" x="1248" y="150" width="462" height="243" rx="15" ry="15" />
+  <text class="box-text">
+    <tspan x="1479" y="252">AI 客服页</tspan>
+    <tspan x="1479" y="330">推荐 / 定价</tspan>
+  </text>
+
+  <rect class="box" x="1836" y="150" width="462" height="243" rx="15" ry="15" />
+  <text class="box-text">
+    <tspan x="2067" y="252">API 文档</tspan>
+    <tspan x="2067" y="330">Swagger UI</tspan>
+  </text>
+
+  <rect class="label" x="483" y="447" width="432" height="174" rx="9" ry="9" />
+  <text class="box-text">
+    <tspan x="699" y="543">HTTP</tspan>
+    <tspan x="699" y="615">RESTful</tspan>
+  </text>
+  <polygon class="arrow" points="642,621 756,621 756,717 798,717 699,813 600,717 642,717" />
+
+  <rect class="label" x="1545" y="447" width="492" height="174" rx="9" ry="9" />
+  <text class="box-text">
+    <tspan x="1791" y="552">WebSocket</tspan>
+    <tspan x="1791" y="624">STOMP</tspan>
+  </text>
+  <polygon class="arrow" points="1734,621 1848,621 1848,717 1890,717 1791,813 1692,717 1734,717" />
+
+  <rect class="layer" x="3" y="654" width="2454" height="444" rx="15" ry="15" />
+  <text class="title" x="1230" y="756">应用接入层（Spring Boot 3.2 单体应用）</text>
+
+  <rect class="box" x="135" y="810" width="408" height="234" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="339" y="900">JWT 认证鉴权</tspan>
+    <tspan x="339" y="966">Spring Security</tspan>
+  </text>
+
+  <rect class="box" x="723" y="810" width="408" height="234" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="927" y="867">接口路由</tspan>
+    <tspan x="927" y="933">Controller</tspan>
+    <tspan x="927" y="999">Validation</tspan>
+  </text>
+
+  <rect class="box" x="1311" y="810" width="408" height="234" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="1515" y="900">WebSocket 入口</tspan>
+    <tspan x="1515" y="966">STOMP / SockJS</tspan>
+  </text>
+
+  <rect class="box" x="1899" y="810" width="408" height="234" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="2103" y="900">统一异常处理</tspan>
+    <tspan x="2103" y="966">Result / Handler</tspan>
+  </text>
+
+  <polygon class="arrow" points="1173,1098 1287,1098 1287,1218 1332,1218 1230,1314 1128,1218 1173,1218" />
+
+  <rect class="layer" x="3" y="1302" width="2454" height="1203" rx="15" ry="15" />
+  <text class="title" x="1230" y="1410">业务服务层</text>
+
+  <rect class="panel" x="72" y="1488" width="1068" height="885" rx="12" ry="12" />
+  <text class="panel-title" x="606" y="1569">基础支撑模块</text>
+
+  <rect class="box" x="132" y="1656" width="366" height="258" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="315" y="1752">数据访问层</tspan>
+    <tspan x="315" y="1818">MyBatis-Plus</tspan>
+  </text>
+
+  <rect class="box" x="714" y="1656" width="366" height="258" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="897" y="1737">安全组件</tspan>
+    <tspan x="897" y="1803">JWT</tspan>
+    <tspan x="897" y="1869">Resolver</tspan>
+  </text>
+
+  <rect class="box" x="132" y="2004" width="366" height="258" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="315" y="2085">实时通信</tspan>
+    <tspan x="315" y="2151">WebSocket</tspan>
+    <tspan x="315" y="2217">STOMP</tspan>
+  </text>
+
+  <rect class="box" x="714" y="2004" width="366" height="258" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="897" y="2070">AI 助手能力</tspan>
+    <tspan x="897" y="2136">推荐 / 定价</tspan>
+    <tspan x="897" y="2202">审核建议</tspan>
+  </text>
+
+  <rect class="panel" x="1320" y="1488" width="1068" height="885" rx="12" ry="12" />
+  <text class="panel-title" x="1854" y="1569">核心业务模块</text>
+
+  <rect class="box" x="1380" y="1656" width="366" height="258" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="1563" y="1737">用户与认证</tspan>
+    <tspan x="1563" y="1803">注册 / 登录</tspan>
+    <tspan x="1563" y="1869">校园认证</tspan>
+  </text>
+
+  <rect class="box" x="1962" y="1656" width="366" height="258" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="2145" y="1737">商品与求购</tspan>
+    <tspan x="2145" y="1803">发布 / 浏览</tspan>
+    <tspan x="2145" y="1869">想要 / 收藏</tspan>
+  </text>
+
+  <rect class="box" x="1380" y="2004" width="366" height="258" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="1563" y="2085">聊天与订单</tspan>
+    <tspan x="1563" y="2151">实时消息</tspan>
+    <tspan x="1563" y="2217">交易 / 评价</tspan>
+  </text>
+
+  <rect class="box" x="1962" y="2004" width="366" height="258" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="2145" y="2085">举报与治理</tspan>
+    <tspan x="2145" y="2151">审核 / 申诉</tspan>
+    <tspan x="2145" y="2217">后台处理</tspan>
+  </text>
+
+  <polygon class="arrow" points="1173,2505 1287,2505 1287,2625 1332,2625 1230,2721 1128,2625 1173,2625" />
+
+  <rect class="layer" x="3" y="2709" width="2454" height="444" rx="15" ry="15" />
+  <text class="title" x="1230" y="2811">数据与存储层</text>
+
+  <rect class="box" x="72" y="2856" width="462" height="246" rx="15" ry="15" />
+  <text class="box-text">
+    <tspan x="303" y="2955">关系数据库</tspan>
+    <tspan x="303" y="3033">MySQL</tspan>
+  </text>
+
+  <rect class="box" x="660" y="2856" width="462" height="246" rx="15" ry="15" />
+  <text class="box-text">
+    <tspan x="891" y="2955">缓存能力</tspan>
+    <tspan x="891" y="3033">Redis（预置）</tspan>
+  </text>
+
+  <rect class="box" x="1248" y="2856" width="462" height="246" rx="15" ry="15" />
+  <text class="box-text">
+    <tspan x="1479" y="2955">对象存储</tspan>
+    <tspan x="1479" y="3033">MinIO（预置）</tspan>
+  </text>
+
+  <rect class="box" x="1836" y="2856" width="462" height="246" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="2067" y="2934">搜索组件</tspan>
+    <tspan x="2067" y="3000">Elasticsearch</tspan>
+    <tspan x="2067" y="3066">（预置）</tspan>
+  </text>
+
+  <polygon class="arrow" points="1173,3153 1287,3153 1287,3273 1332,3273 1230,3369 1128,3273 1173,3273" />
+
+  <rect class="layer" x="3" y="3357" width="2454" height="444" rx="15" ry="15" />
+  <text class="title" x="1230" y="3459">运行环境</text>
+
+  <rect class="box" x="72" y="3504" width="462" height="246" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="303" y="3570">本地操作系统</tspan>
+    <tspan x="303" y="3636">Windows</tspan>
+    <tspan x="303" y="3702">localhost</tspan>
+  </text>
+
+  <rect class="box" x="660" y="3504" width="462" height="246" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="891" y="3570">后端运行环境</tspan>
+    <tspan x="891" y="3636">JDK 17+</tspan>
+    <tspan x="891" y="3702">Maven 3.6+</tspan>
+  </text>
+
+  <rect class="box" x="1248" y="3504" width="462" height="246" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="1479" y="3570">前端运行环境</tspan>
+    <tspan x="1479" y="3636">Node.js 16+</tspan>
+    <tspan x="1479" y="3702">Vite / npm</tspan>
+  </text>
+
+  <rect class="box" x="1836" y="3504" width="462" height="246" rx="15" ry="15" />
+  <text class="mini-text">
+    <tspan x="2067" y="3570">本地访问入口</tspan>
+    <tspan x="2067" y="3636">浏览器 / Swagger</tspan>
+    <tspan x="2067" y="3702">3000 / 8081</tspan>
+  </text>
+</svg>

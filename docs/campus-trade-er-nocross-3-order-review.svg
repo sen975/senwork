@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #fff; }
+      .entity, .attr, .rel { fill: #fff; stroke: #000; stroke-width: 3.2; }
+      .line { stroke: #000; stroke-width: 2.8; fill: none; }
+      .title { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 50px; font-weight: 700; fill: #000; text-anchor: middle; }
+      .entity-text { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 42px; font-weight: 700; fill: #000; text-anchor: middle; }
+      .attr-text { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 32px; font-weight: 700; fill: #000; text-anchor: middle; }
+      .rel-text { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 34px; font-weight: 700; fill: #000; text-anchor: middle; }
+      .card { font-family: "Microsoft YaHei", "SimHei", sans-serif; font-size: 38px; font-weight: 700; fill: #000; text-anchor: middle; }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1600" height="1000" />
+  <text class="title" x="800" y="58">订单与评价 E-R 子图</text>
+
+  <rect class="entity" x="650" y="390" width="300" height="105" />
+  <text class="entity-text" x="800" y="456">订单</text>
+  <ellipse class="attr" cx="800" cy="300" rx="115" ry="40" />
+  <text class="attr-text" x="800" y="311">订单ID</text>
+  <line class="line" x1="800" y1="340" x2="800" y2="390" />
+  <ellipse class="attr" cx="550" cy="360" rx="130" ry="40" />
+  <text class="attr-text" x="550" y="371">订单编号</text>
+  <line class="line" x1="655" y1="385" x2="680" y2="395" />
+  <ellipse class="attr" cx="1050" cy="360" rx="115" ry="40" />
+  <text class="attr-text" x="1050" y="371">成交价</text>
+  <line class="line" x1="950" y1="385" x2="920" y2="395" />
+  <ellipse class="attr" cx="560" cy="545" rx="130" ry="40" />
+  <text class="attr-text" x="560" y="556">订单状态</text>
+  <line class="line" x1="655" y1="510" x2="680" y2="495" />
+  <ellipse class="attr" cx="1045" cy="545" rx="130" ry="40" />
+  <text class="attr-text" x="1045" y="556">支付状态</text>
+  <line class="line" x1="945" y1="510" x2="920" y2="495" />
+
+  <rect class="entity" x="90" y="150" width="250" height="100" />
+  <text class="entity-text" x="215" y="214">用户</text>
+  <ellipse class="attr" cx="215" cy="70" rx="110" ry="40" />
+  <text class="attr-text" x="215" y="81">用户ID</text>
+  <line class="line" x1="215" y1="110" x2="215" y2="150" />
+  <ellipse class="attr" cx="95" cy="310" rx="115" ry="40" />
+  <text class="attr-text" x="95" y="321">用户名</text>
+  <line class="line" x1="165" y1="275" x2="190" y2="250" />
+
+  <polygon class="rel" points="425,155 505,205 425,255 345,205" />
+  <text class="rel-text" x="425" y="218">买家</text>
+  <line class="line" x1="340" y1="205" x2="345" y2="205" />
+  <polyline class="line" points="505,205 650,205 650,405" />
+  <text class="card" x="365" y="190">1</text>
+  <text class="card" x="625" y="380">n</text>
+
+  <polygon class="rel" points="425,310 505,360 425,410 345,360" />
+  <text class="rel-text" x="425" y="373">卖家</text>
+  <polyline class="line" points="340,230 345,230 345,360" />
+  <polyline class="line" points="505,360 610,360 610,460 650,460" />
+  <text class="card" x="365" y="345">1</text>
+  <text class="card" x="625" y="445">n</text>
+
+  <rect class="entity" x="1210" y="130" width="260" height="100" />
+  <text class="entity-text" x="1340" y="194">商品</text>
+  <ellipse class="attr" cx="1340" cy="60" rx="115" ry="40" />
+  <text class="attr-text" x="1340" y="71">商品ID</text>
+  <line class="line" x1="1340" y1="100" x2="1340" y2="130" />
+  <ellipse class="attr" cx="1485" cy="185" rx="95" ry="40" />
+  <text class="attr-text" x="1485" y="196">标题</text>
+  <line class="line" x1="1390" y1="185" x2="1470" y2="185" />
+
+  <polygon class="rel" points="1115,250 1195,300 1115,350 1035,300" />
+  <text class="rel-text" x="1115" y="313">生成</text>
+  <polyline class="line" points="1210,180 1115,180 1115,250" />
+  <polyline class="line" points="1035,300 950,300 950,405" />
+  <text class="card" x="1185" y="170">1</text>
+  <text class="card" x="970" y="380">n</text>
+
+  <rect class="entity" x="1210" y="650" width="260" height="100" />
+  <text class="entity-text" x="1340" y="714">求购</text>
+  <ellipse class="attr" cx="1340" cy="840" rx="115" ry="40" />
+  <text class="attr-text" x="1340" y="851">求购ID</text>
+  <line class="line" x1="1340" y1="800" x2="1340" y2="750" />
+  <ellipse class="attr" cx="1460" cy="705" rx="130" ry="40" />
+  <text class="attr-text" x="1460" y="716">预算区间</text>
+  <line class="line" x1="1335" y1="705" x2="1470" y2="705" />
+
+  <polygon class="rel" points="1115,540 1195,590 1115,640 1035,590" />
+  <text class="rel-text" x="1115" y="603">生成</text>
+  <polyline class="line" points="1210,700 1115,700 1115,640" />
+  <polyline class="line" points="1035,590 950,590 950,480" />
+  <text class="card" x="1185" y="695">1</text>
+  <text class="card" x="970" y="520">n</text>
+
+  <polygon class="rel" points="800,620 880,670 800,720 720,670" />
+  <text class="rel-text" x="800" y="683">产生</text>
+  <line class="line" x1="800" y1="495" x2="800" y2="620" />
+  <text class="card" x="835" y="600">1</text>
+
+  <rect class="entity" x="650" y="800" width="300" height="105" />
+  <text class="entity-text" x="800" y="866">评价</text>
+  <line class="line" x1="800" y1="720" x2="800" y2="800" />
+  <text class="card" x="835" y="770">n</text>
+  <ellipse class="attr" cx="560" cy="800" rx="115" ry="40" />
+  <text class="attr-text" x="560" y="811">评价ID</text>
+  <line class="line" x1="650" y1="825" x2="680" y2="830" />
+  <ellipse class="attr" cx="1040" cy="800" rx="95" ry="40" />
+  <text class="attr-text" x="1040" y="811">评分</text>
+  <line class="line" x1="950" y1="825" x2="920" y2="830" />
+  <ellipse class="attr" cx="560" cy="935" rx="95" ry="40" />
+  <text class="attr-text" x="560" y="946">内容</text>
+  <line class="line" x1="650" y1="880" x2="675" y2="865" />
+  <ellipse class="attr" cx="1040" cy="935" rx="95" ry="40" />
+  <text class="attr-text" x="1040" y="946">标签</text>
+  <line class="line" x1="950" y1="880" x2="925" y2="865" />
+
+  <g id="relation-overlays">
+    <polygon class="rel" points="425,155 505,205 425,255 345,205" />
+    <text class="rel-text" x="425" y="218">买家</text>
+    <polygon class="rel" points="425,310 505,360 425,410 345,360" />
+    <text class="rel-text" x="425" y="373">卖家</text>
+    <polygon class="rel" points="1115,250 1195,300 1115,350 1035,300" />
+    <text class="rel-text" x="1115" y="313">生成</text>
+    <polygon class="rel" points="1115,540 1195,590 1115,640 1035,590" />
+    <text class="rel-text" x="1115" y="603">生成</text>
+    <polygon class="rel" points="800,620 880,670 800,720 720,670" />
+    <text class="rel-text" x="800" y="683">产生</text>
+  </g>
+
+  <g id="entity-overlays">
+    <rect class="entity" x="650" y="390" width="300" height="105" />
+    <text class="entity-text" x="800" y="456">订单</text>
+    <rect class="entity" x="90" y="150" width="250" height="100" />
+    <text class="entity-text" x="215" y="214">用户</text>
+    <rect class="entity" x="1210" y="130" width="260" height="100" />
+    <text class="entity-text" x="1340" y="194">商品</text>
+    <rect class="entity" x="1210" y="650" width="260" height="100" />
+    <text class="entity-text" x="1340" y="714">求购</text>
+    <rect class="entity" x="650" y="800" width="300" height="105" />
+    <text class="entity-text" x="800" y="866">评价</text>
+  </g>
+</svg>

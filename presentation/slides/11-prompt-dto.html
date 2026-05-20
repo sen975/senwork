@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, initial-scale=1.0">
+  <title>我先定义输出协议，再让模型回答</title>
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <style></style>
+</head>
+<body>
+  <div class="page">
+    <div class="bg-orb bg-orb--one"></div>
+    <div class="bg-orb bg-orb--two"></div>
+    <div class="bg-grid"></div>
+    <header class="chrome">
+      <div class="chrome__left">
+        <span class="eyebrow">结构化输出</span>
+      </div>
+      <div class="chrome__right">11 / 20</div>
+    </header>
+    
+      <section class="title-block ">
+        <p class="overline">AI 技术设计</p>
+        <h1 class="title">我先定义输出协议，再让模型回答</h1>
+        <p class="subtitle">这样前端和后端都能稳定解析，不会因为模型换句话说法就把业务打乱。</p>
+      </section>
+    
+    <main class="content ">
+      
+      <div class="grid grid-2">
+        <div class="stack">
+          <div class="code-panel">
+            SUMMARY: 一句话总结<br>
+            ANSWER: 对用户的自然语言回复<br>
+            RECOMMEND: 商品ID|推荐理由<br><br>
+            DECISION: APPROVED / REJECTED / REVIEW<br>
+            DECISION: RESOLVED / REJECTED / ESCALATE
+          </div>
+          
+    <div class="card">
+      <h3>解析方式</h3>
+      <p>按前缀读取字段，再映射到 DTO。解析失败时直接走兜底，不把不稳定文本交给前端。</p>
+    </div>
+  
+        </div>
+        <div class="stack">
+          
+    <div class="card">
+      <h3>结构化返回</h3>
+      <p>AiSuggestionResponse / AiChatResponseDTO / AiProductAuditDecisionDTO / AiReportDecisionDTO</p>
+    </div>
+  
+          
+    <div class="card">
+      <h3>统一字段</h3>
+      <p>enabled / success / scene / title / summary / reason / rawContent / errorMessage</p>
+    </div>
+  
+          
+    <div class="card">
+      <h3>价值</h3>
+      <p>UI 层只关心结果，不关心模型回答时用了什么措辞。</p>
+    </div>
+  
+        </div>
+      </div>
+    
+    </main>
+    <footer class="page-footer">
+      <span>校园二手交易平台 · AI 设计版</span>
+      <span>11</span>
+    </footer>
+    <aside class="speaker-notes">这页是技术核心之一：把大模型输出收束成可编程协议。</aside>
+  </div>
+</body>
+</html>

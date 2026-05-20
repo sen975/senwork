@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, initial-scale=1.0">
+  <title>前端只负责好用，复杂度留给后端</title>
+  <link rel="stylesheet" href="../shared/tokens.css">
+  <style></style>
+</head>
+<body>
+  <div class="page">
+    <div class="bg-orb bg-orb--one"></div>
+    <div class="bg-orb bg-orb--two"></div>
+    <div class="bg-grid"></div>
+    <header class="chrome">
+      <div class="chrome__left">
+        <span class="eyebrow">前后端联调</span>
+      </div>
+      <div class="chrome__right">16 / 20</div>
+    </header>
+    
+      <section class="title-block ">
+        <p class="overline">AI 技术设计</p>
+        <h1 class="title">前端只负责好用，复杂度留给后端</h1>
+        <p class="subtitle">AI 客服页做成两个 tab：推荐和定价。表单校验、超时提示和结果状态都在前端收口。</p>
+      </section>
+    
+    <main class="content ">
+      
+      <div class="mock-ui">
+        <div class="tab-bar">
+          <div class="tab is-active">商品推荐</div>
+          <div class="tab">价格建议</div>
+        </div>
+        <div class="mock-pane">
+          <div class="mock-form">
+            <div class="mock-label">想买什么</div>
+            <div class="mock-field mock-field--lg"></div>
+            <div class="mock-badges">
+              <span class="mock-badge">分类</span>
+              <span class="mock-badge">成色</span>
+              <span class="mock-badge">推荐数量</span>
+            </div>
+            <div class="mock-field"></div>
+          </div>
+          <div class="mock-result">
+            <div class="result-title">AI 生成结果</div>
+            <div class="mock-field mock-field--lg"></div>
+            <div class="mock-badges">
+              <span class="mock-badge">AI 生成</span>
+              <span class="mock-badge">兜底结果</span>
+              <span class="mock-badge">超时提示</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="grid grid-2" style="margin-top:18px">
+        
+    <div class="card">
+      <h3>前端接口</h3>
+      <p>/api/ai/customer-service/chat<br>/api/ai/customer-service/pricing</p>
+    </div>
+  
+        
+    <div class="card">
+      <h3>体验设计</h3>
+      <p>结果区区分 AI 生成和兜底结果，避免用户误以为所有结果都来自模型。</p>
+    </div>
+  
+      </div>
+    
+    </main>
+    <footer class="page-footer">
+      <span>校园二手交易平台 · AI 设计版</span>
+      <span>16</span>
+    </footer>
+    <aside class="speaker-notes">这里说明前端不是简单展示，而是明确区分 AI 生成和兜底结果。</aside>
+  </div>
+</body>
+</html>

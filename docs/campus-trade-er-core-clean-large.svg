@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2200" height="1600" viewBox="0 0 2200 1600" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .entity { fill: #ffffff; stroke: #000000; stroke-width: 3; }
+      .header { fill: #f1f1f1; stroke: #000000; stroke-width: 3; }
+      .line { stroke: #000000; stroke-width: 2.8; fill: none; }
+      .rel { fill: #ffffff; stroke: #000000; stroke-width: 2.4; }
+      .title {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 42px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .entity-title {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 34px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .field {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 24px;
+        font-weight: 600;
+        fill: #000000;
+        text-anchor: start;
+      }
+      .rel-text {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 24px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .card {
+        font-family: "Microsoft YaHei", "SimHei", sans-serif;
+        font-size: 28px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+    </style>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="2200" height="1600" />
+  <text class="title" x="1100" y="52">校园二手交易平台核心 E-R 图</text>
+
+  <!-- 用户 -->
+  <rect class="entity" x="890" y="80" width="420" height="260" rx="4" ry="4" />
+  <rect class="header" x="890" y="80" width="420" height="58" rx="4" ry="4" />
+  <text class="entity-title" x="1100" y="120">用户 user</text>
+  <text class="field" x="920" y="174">PK id：用户ID</text>
+  <text class="field" x="920" y="207">username：用户名</text>
+  <text class="field" x="920" y="240">student_id：学号</text>
+  <text class="field" x="920" y="273">verified：认证状态</text>
+  <text class="field" x="920" y="306">role / status：角色状态</text>
+
+  <!-- 商品 -->
+  <rect class="entity" x="90" y="430" width="430" height="280" rx="4" ry="4" />
+  <rect class="header" x="90" y="430" width="430" height="58" rx="4" ry="4" />
+  <text class="entity-title" x="305" y="470">商品 product</text>
+  <text class="field" x="120" y="524">PK id：商品ID</text>
+  <text class="field" x="120" y="557">FK user_id：发布者</text>
+  <text class="field" x="120" y="590">title / price：标题价格</text>
+  <text class="field" x="120" y="623">category：分类</text>
+  <text class="field" x="120" y="656">status：商品状态</text>
+  <text class="field" x="120" y="689">audit_status：审核状态</text>
+
+  <!-- 想要记录 -->
+  <rect class="entity" x="630" y="450" width="360" height="210" rx="4" ry="4" />
+  <rect class="header" x="630" y="450" width="360" height="58" rx="4" ry="4" />
+  <text class="entity-title" x="810" y="490">想要 user_want</text>
+  <text class="field" x="660" y="544">PK id：记录ID</text>
+  <text class="field" x="660" y="577">FK user_id：用户ID</text>
+  <text class="field" x="660" y="610">FK product_id：商品ID</text>
+  <text class="field" x="660" y="643">create_time：创建时间</text>
+
+  <!-- 求购 -->
+  <rect class="entity" x="1680" y="430" width="430" height="280" rx="4" ry="4" />
+  <rect class="header" x="1680" y="430" width="430" height="58" rx="4" ry="4" />
+  <text class="entity-title" x="1895" y="470">求购 request</text>
+  <text class="field" x="1710" y="524">PK id：求购ID</text>
+  <text class="field" x="1710" y="557">FK user_id：发布者</text>
+  <text class="field" x="1710" y="590">title：求购标题</text>
+  <text class="field" x="1710" y="623">budget_min/max：预算</text>
+  <text class="field" x="1710" y="656">category：分类</text>
+  <text class="field" x="1710" y="689">status：求购状态</text>
+
+  <!-- 聊天室 -->
+  <rect class="entity" x="90" y="850" width="430" height="250" rx="4" ry="4" />
+  <rect class="header" x="90" y="850" width="430" height="58" rx="4" ry="4" />
+  <text class="entity-title" x="305" y="890">聊天室 chat_room</text>
+  <text class="field" x="120" y="944">PK id：聊天室ID</text>
+  <text class="field" x="120" y="977">FK product_id/request_id</text>
+  <text class="field" x="120" y="1010">user1_id / user2_id</text>
+  <text class="field" x="120" y="1043">last_message：最后消息</text>
+  <text class="field" x="120" y="1076">last_message_time：时间</text>
+
+  <!-- 消息 -->
+  <rect class="entity" x="90" y="1220" width="430" height="230" rx="4" ry="4" />
+  <rect class="header" x="90" y="1220" width="430" height="58" rx="4" ry="4" />
+  <text class="entity-title" x="305" y="1260">消息 message</text>
+  <text class="field" x="120" y="1314">PK id：消息ID</text>
+  <text class="field" x="120" y="1347">FK room_id：聊天室ID</text>
+  <text class="field" x="120" y="1380">FK sender_id：发送者</text>
+  <text class="field" x="120" y="1413">content / type：内容类型</text>
+  <text class="field" x="120" y="1446">read_status：已读状态</text>
+
+  <!-- 订单 -->
+  <rect class="entity" x="890" y="840" width="440" height="330" rx="4" ry="4" />
+  <rect class="header" x="890" y="840" width="440" height="58" rx="4" ry="4" />
+  <text class="entity-title" x="1110" y="880">订单 orders</text>
+  <text class="field" x="920" y="934">PK id：订单ID</text>
+  <text class="field" x="920" y="967">order_no：订单编号</text>
+  <text class="field" x="920" y="1000">buyer_id / seller_id</text>
+  <text class="field" x="920" y="1033">product_id / request_id</text>
+  <text class="field" x="920" y="1066">price：成交价格</text>
+  <text class="field" x="920" y="1099">status：订单状态</text>
+  <text class="field" x="920" y="1132">payment_status：支付状态</text>
+
+  <!-- 评价 -->
+  <rect class="entity" x="650" y="1250" width="420" height="250" rx="4" ry="4" />
+  <rect class="header" x="650" y="1250" width="420" height="58" rx="4" ry="4" />
+  <text class="entity-title" x="860" y="1290">评价 review</text>
+  <text class="field" x="680" y="1344">PK id：评价ID</text>
+  <text class="field" x="680" y="1377">FK order_id：订单ID</text>
+  <text class="field" x="680" y="1410">reviewer_id / reviewee_id</text>
+  <text class="field" x="680" y="1443">rating：评分</text>
+  <text class="field" x="680" y="1476">content / tags：内容标签</text>
+
+  <!-- 举报 -->
+  <rect class="entity" x="1590" y="870" width="500" height="330" rx="4" ry="4" />
+  <rect class="header" x="1590" y="870" width="500" height="58" rx="4" ry="4" />
+  <text class="entity-title" x="1840" y="910">举报 report</text>
+  <text class="field" x="1620" y="964">PK id：举报ID</text>
+  <text class="field" x="1620" y="997">reporter_id：举报人</text>
+  <text class="field" x="1620" y="1030">reported_user_id：被举报用户</text>
+  <text class="field" x="1620" y="1063">reported_product/request_id</text>
+  <text class="field" x="1620" y="1096">FK order_id：关联订单</text>
+  <text class="field" x="1620" y="1129">reason / status：原因状态</text>
+  <text class="field" x="1620" y="1162">handler_id：处理人</text>
+
+  <!-- 关系连线：用户发布商品 -->
+  <polyline class="line" points="890,170 305,170 305,430" />
+  <rect class="rel" x="545" y="138" width="130" height="46" rx="23" ry="23" />
+  <text class="rel-text" x="610" y="169">发布</text>
+  <text class="card" x="865" y="160">1</text>
+  <text class="card" x="330" y="415">n</text>
+
+  <!-- 关系连线：用户发布求购 -->
+  <polyline class="line" points="1310,170 1895,170 1895,430" />
+  <rect class="rel" x="1525" y="138" width="130" height="46" rx="23" ry="23" />
+  <text class="rel-text" x="1590" y="169">发布</text>
+  <text class="card" x="1335" y="160">1</text>
+  <text class="card" x="1870" y="415">n</text>
+
+  <!-- 关系连线：用户想要商品 -->
+  <polyline class="line" points="1040,340 1040,382 810,382 810,450" />
+  <rect class="rel" x="850" y="359" width="130" height="46" rx="23" ry="23" />
+  <text class="rel-text" x="915" y="390">想要</text>
+  <text class="card" x="1062" y="365">1</text>
+  <text class="card" x="835" y="438">n</text>
+
+  <polyline class="line" points="520,555 630,555" />
+  <rect class="rel" x="530" y="528" width="92" height="46" rx="23" ry="23" />
+  <text class="rel-text" x="576" y="559">对应</text>
+  <text class="card" x="542" y="540">1</text>
+  <text class="card" x="610" y="540">n</text>
+
+  <!-- 关系连线：用户参与聊天室 -->
+  <polyline class="line" points="890,300 45,300 45,975 90,975" />
+  <rect class="rel" x="18" y="620" width="110" height="46" rx="23" ry="23" />
+  <text class="rel-text" x="73" y="651">参与</text>
+  <text class="card" x="865" y="292">1</text>
+  <text class="card" x="75" y="960">n</text>
+
+  <!-- 关系连线：聊天室包含消息 -->
+  <polyline class="line" points="305,1100 305,1220" />
+  <rect class="rel" x="240" y="1141" width="130" height="46" rx="23" ry="23" />
+  <text class="rel-text" x="305" y="1172">包含</text>
+  <text class="card" x="335" y="1120">1</text>
+  <text class="card" x="335" y="1210">n</text>
+
+  <!-- 关系连线：商品生成订单 -->
+  <polyline class="line" points="520,620 760,620 760,1000 890,1000" />
+  <rect class="rel" x="695" y="750" width="130" height="46" rx="23" ry="23" />
+  <text class="rel-text" x="760" y="781">生成</text>
+  <text class="card" x="545" y="610">1</text>
+  <text class="card" x="875" y="990">n</text>
+
+  <!-- 关系连线：求购生成订单 -->
+  <polyline class="line" points="1680,620 1480,620 1480,1000 1330,1000" />
+  <rect class="rel" x="1415" y="750" width="130" height="46" rx="23" ry="23" />
+  <text class="rel-text" x="1480" y="781">生成</text>
+  <text class="card" x="1655" y="610">1</text>
+  <text class="card" x="1348" y="990">n</text>
+
+  <!-- 关系连线：用户作为买卖双方进入订单 -->
+  <polyline class="line" points="1120,340 1120,840" />
+  <rect class="rel" x="1025" y="566" width="190" height="46" rx="23" ry="23" />
+  <text class="rel-text" x="1120" y="597">买卖双方</text>
+  <text class="card" x="1145" y="365">1</text>
+  <text class="card" x="1145" y="825">n</text>
+
+  <!-- 关系连线：订单产生评价 -->
+  <polyline class="line" points="1030,1170 1030,1250" />
+  <rect class="rel" x="955" y="1192" width="150" height="46" rx="23" ry="23" />
+  <text class="rel-text" x="1030" y="1223">产生评价</text>
+  <text class="card" x="1060" y="1188">1</text>
+  <text class="card" x="1060" y="1248">n</text>
+
+  <!-- 关系连线：订单关联举报 -->
+  <polyline class="line" points="1330,1020 1590,1020" />
+  <rect class="rel" x="1385" y="993" width="150" height="46" rx="23" ry="23" />
+  <text class="rel-text" x="1460" y="1024">关联举报</text>
+  <text class="card" x="1350" y="1008">1</text>
+  <text class="card" x="1570" y="1008">n</text>
+</svg>

@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1754" height="1240" viewBox="0 0 1754 1240" shape-rendering="geometricPrecision" text-rendering="geometricPrecision">
+  <defs>
+    <style>
+      .bg { fill: #ffffff; }
+      .head { fill: #ffffff; stroke: #000000; stroke-width: 2.2; }
+      .life { stroke: #555555; stroke-width: 1.8; stroke-dasharray: 8 8; }
+      .act { fill: #ffffff; stroke: #000000; stroke-width: 2; }
+      .msg { stroke: #000000; stroke-width: 2.1; fill: none; }
+      .note { fill: #ffffff; stroke: #000000; stroke-width: 1.5; }
+      .alt { fill: none; stroke: #000000; stroke-width: 2; }
+      .class-box { fill: #ffffff; stroke: #4f81bd; stroke-width: 2.2; }
+      .class-head { fill: #eef4fb; stroke: #4f81bd; stroke-width: 2.2; }
+      .line { stroke: #4f81bd; stroke-width: 2.1; fill: none; }
+      .title {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 38px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .head-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 27px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .step-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #000000;
+      }
+      .alt-text {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #000000;
+      }
+      .class-name {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 26px;
+        font-weight: 700;
+        fill: #000000;
+        text-anchor: middle;
+      }
+      .member {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 20px;
+        font-weight: 600;
+        fill: #000000;
+      }
+      .label {
+        font-family: "Microsoft YaHei", "SimHei", "Times New Roman", serif;
+        font-size: 18px;
+        font-weight: 700;
+        fill: #4f81bd;
+      }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#000000"/>
+    </marker>
+    <marker id="bluearrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#4f81bd"/>
+    </marker>
+  </defs>
+  <rect class="bg" x="0" y="0" width="1754" height="1240"/>
+  <text class="title" x="877" y="44">Product Publishing and Review Class Diagram</text>
+  <polyline class="line" points="285.0,366 285.0,436.0 590.0,436.0 590.0,506" marker-end="url(#bluearrow)"/>
+  <text class="label" x="445.5" y="428.0">call</text>
+  <polyline class="line" points="990,228.0 905.0,228.0 905.0,629.0 820,629.0" marker-end="url(#bluearrow)"/>
+  <text class="label" x="913.0" y="420.5">review</text>
+  <polyline class="line" points="820,629.0 895.0,629.0 895.0,1000.0 970,1000.0" marker-end="url(#bluearrow)"/>
+  <text class="label" x="903.0" y="806.5">AI audit</text>
+  <polyline class="line" points="820,629.0 1055.0,629.0 1055.0,629.0 1290,629.0" marker-end="url(#bluearrow)"/>
+  <text class="label" x="1063.0" y="621.0">entity</text>
+  <rect class="class-box" x="60" y="90" width="450" height="276"/>
+  <rect class="class-head" x="60" y="90" width="450" height="48"/>
+  <text class="class-name" x="285.0" y="112">ProductController</text>
+  <line class="line" x1="60" y1="140" x2="510" y2="140"/>
+  <text class="member" x="76" y="174">- productService : ProductService</text>
+  <text class="member" x="76" y="204">- currentUserResolver :</text>
+  <text class="member" x="76" y="234">CurrentUserResolver</text>
+  <text class="member" x="76" y="264">+ publishProduct()</text>
+  <text class="member" x="76" y="294">+ getProductPage()</text>
+  <text class="member" x="76" y="324">+ wantProduct()</text>
+  <rect class="class-box" x="360" y="506" width="460" height="246"/>
+  <rect class="class-head" x="360" y="506" width="460" height="48"/>
+  <text class="class-name" x="590.0" y="528">ProductServiceImpl</text>
+  <line class="line" x1="360" y1="556" x2="820" y2="556"/>
+  <text class="member" x="376" y="590">- userService / userWantMapper</text>
+  <text class="member" x="376" y="620">- aiAssistantService</text>
+  <text class="member" x="376" y="650">+ publishProduct()</text>
+  <text class="member" x="376" y="680">+ updateProduct()</text>
+  <text class="member" x="376" y="710">+ listAiReferenceProducts()</text>
+  <rect class="class-box" x="990" y="90" width="460" height="276"/>
+  <rect class="class-head" x="990" y="90" width="460" height="48"/>
+  <text class="class-name" x="1220.0" y="112">AdminProductController</text>
+  <line class="line" x1="990" y1="140" x2="1450" y2="140"/>
+  <text class="member" x="1006" y="174">- productService : ProductService</text>
+  <text class="member" x="1006" y="204">+ getProducts()</text>
+  <text class="member" x="1006" y="234">+ aiReviewProduct()</text>
+  <text class="member" x="1006" y="264">+ approveProduct()</text>
+  <text class="member" x="1006" y="294">+ rejectProduct()</text>
+  <rect class="class-box" x="1290" y="506" width="430" height="246"/>
+  <rect class="class-head" x="1290" y="506" width="430" height="48"/>
+  <text class="class-name" x="1505.0" y="528">Product</text>
+  <line class="line" x1="1290" y1="556" x2="1720" y2="556"/>
+  <text class="member" x="1306" y="590">title / description / price</text>
+  <text class="member" x="1306" y="620">category / conditionLevel</text>
+  <text class="member" x="1306" y="650">status / auditStatus / auditSource</text>
+  <rect class="class-box" x="970" y="892" width="500" height="216"/>
+  <rect class="class-head" x="970" y="892" width="500" height="48"/>
+  <text class="class-name" x="1220.0" y="914">AiAssistantServiceImpl</text>
+  <line class="line" x1="970" y1="942" x2="1470" y2="942"/>
+  <text class="member" x="986" y="976">- aiProperties / aiRestTemplate</text>
+  <text class="member" x="986" y="1006">+ reviewProduct()</text>
+  <text class="member" x="986" y="1036">+ recommendProducts()</text>
+  <text class="member" x="986" y="1066">+ buildPricingSuggestion()</text>
+</svg>
